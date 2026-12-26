@@ -79,7 +79,7 @@ h1 em { font-style: normal; color: var(--night-run); }
 .lede { max-inline-size: 23em; color: #d5e5eb; font-size: clamp(1rem, .85rem + .35vw, 1.18rem); }
 .intro .actions { margin-block-start: 1.85rem; gap: .75rem; }
 .intro .btn { min-block-size: 50px; padding-inline: 1rem; }
-#film { container-type: inline-size; }
+figure:not(.chart) { container-type: inline-size; }
 #film video { box-shadow: 0 0 0 1px var(--night-line), 0 1.25rem 3rem #03152166; }
 #film :is(.film-duration, summary, a) { color: var(--night-muted); }
 #film .transcript[open] { background: var(--ink); }
@@ -88,6 +88,14 @@ h1 em { font-style: normal; color: var(--night-run); }
 figure { min-inline-size: 0; }
 figure:not(.chart) { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1rem; font-size: .9rem; }
 video { inline-size: 100%; block-size: auto; aspect-ratio: 16 / 9; background: var(--ink); border-radius: var(--radius) var(--radius) 0 0; order: -3; }
+/* Native controls push captions upwards when paused or seeking. Keep them below the recording. */
+@supports (block-size: 1cqi) {
+  video:not(:fullscreen) {
+    block-size: calc(56.25cqi + 6rem);
+    object-fit: contain;
+    object-position: center top;
+  }
+}
 .media-status { order: -2; flex-basis: 100%; background: var(--night-queue); color: var(--ink); }
 .media-status:not(:empty) { padding: .45rem .8rem; }
 .media-links { margin-inline-start: auto; gap: .85rem; }
