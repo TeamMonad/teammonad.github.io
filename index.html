@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LabWeaver｜让实验室，走出机房。</title>
+  <meta name="description" content="LabWeaver 高校实验教学与科研计算平台。看六段实操、百人规模测试与建设前后对比，为本校的一门课准备试点需求单。">
+  <meta name="theme-color" content="#10263B">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="LabWeaver｜让实验室，走出机房。">
+  <meta property="og:description" content="在自己的电脑上做实验，把课程和课题组的资源放在一起管理。从六段实操了解高校试点。">
+  <meta property="og:image" content="https://labweaver.2018wzh.top/media/campus.jpg?v=campus28">
+  <meta property="og:url" content="https://labweaver.2018wzh.top/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 2 44 13.5v21L24 46 4 34.5v-21z' fill='%2310263B'/%3E%3Cpath d='m13 15 11 9 11-9M13 25l11 9 11-9' fill='none' stroke='%2379E2C7' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="media/campus.jpg?v=campus28" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css?v=campus28">
+  <script src="app.js?v=campus28" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header" id="top">
+    <div class="wrap mast">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" width="36" height="40" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M24 2 44 13.5v21L24 46 4 34.5v-21z" stroke-width="3"/>
+          <path d="m13 15 11 9 11-9M13 25l11 9 11-9" stroke-width="4"/>
+        </svg>
+        LabWeaver
+      </a>
+      <nav aria-label="主导航">
+        <a href="#roles">角色直达</a>
+        <a href="#scenes">实操课表</a>
+        <a href="#comparison">建设对比</a>
+        <a href="#scale">规模实测</a>
+        <a href="https://portal.labweaver.2018wzh.top/help/">使用手册</a>
+      </nav>
+      <a class="btn login" href="https://portal.labweaver.2018wzh.top/">进入控制台 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap spread">
+        <div class="intro">
+          <p class="kicker">高校实验教学与科研计算平台</p>
+          <h1 id="hero-title">让实验室，<br><em>走出机房。</em></h1>
+          <p class="lede">学生用自己的 VS Code 连接教学机，也能在浏览器里打开实验桌面。教师在线验收作业，实验中心按课程和科研项目核对用量。</p>
+          <div class="actions">
+            <a class="btn primary" href="#film"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16"><path d="M3 1v14l12-7z" fill="currentColor"/></svg>看品牌片</a>
+            <a class="btn" href="#pilot">高校试用与技术交流 <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <figure id="film">
+          <video id="story-video" aria-label="LabWeaver 高校实验教学与科研计算平台品牌片" aria-details="story-transcript" controls playsinline preload="none" width="1920" height="1080" poster="media/campus.jpg?v=campus28" src="media/campus.mp4?v=campus28">
+            <track kind="captions" src="media/campus.vtt?v=campus28" srclang="zh" label="中文字幕" default>
+          </video>
+          <p class="media-status" role="status"></p>
+        <!-- film:campus:start -->
+<span class="film-duration">01:30</span>
+<div class="chapters">
+<button type="button" data-video="story-video" data-seek="0"><time datetime="PT0S">00:00</time> 开学准备</button>
+<button type="button" data-video="story-video" data-seek="10"><time datetime="PT10S">00:10</time> 一次备课</button>
+<button type="button" data-video="story-video" data-seek="22"><time datetime="PT22S">00:22</time> 学生接入</button>
+<button type="button" data-video="story-video" data-seek="35"><time datetime="PT35S">00:35</time> 内核与路由</button>
+<button type="button" data-video="story-video" data-seek="48"><time datetime="PT48S">00:48</time> 作业验收</button>
+<button type="button" data-video="story-video" data-seek="60"><time datetime="PT60S">01:00</time> GPU 与 AI</button>
+<button type="button" data-video="story-video" data-seek="72"><time datetime="PT72S">01:12</time> 分配与用量</button>
+<button type="button" data-video="story-video" data-seek="83"><time datetime="PT83S">01:23</time> 走出机房</button>
+</div>
+<details class="transcript" id="story-transcript"><summary>完整文字稿</summary>
+<h2><time datetime="PT0S">00:00</time> 开学准备</h2>
+<p><time datetime="PT0.3S">00:00</time> 每到开学，都要重新装一遍软件吗？<br>画面：教师填写程序设计课的桌面预留申请。</p>
+<p><time datetime="PT5.2S">00:05</time> 好不容易准备好了，机位够不够？<br>画面：学生乙看到并发已满，正在排队。</p>
+<h2><time datetime="PT10S">00:10</time> 一次备课</h2>
+<p><time datetime="PT10.2S">00:10</time> 老师备一次课，出一道机位交接的题。<br>画面：题目中，两班在十点交接，要求计算同时用机的峰值。</p>
+<p><time datetime="PT15.3S">00:15</time> 选好桌面和评分规则，随作业一起发给学生。<br>画面：发布表单中，教师选择桌面模板、评分器和私有用例版本。</p>
+<h2><time datetime="PT22S">00:22</time> 学生接入</h2>
+<p><time datetime="PT22.3S">00:22</time> 用系统自带的 SSH，不用另装平台客户端。<br>画面：学生在 Linux 桌面使用 VS Code Remote-SSH，经系统 OpenSSH 跳板连接普通教学机，查找 SYS_getpid。左下角显示 SSH: xv6。</p>
+<p><time datetime="PT28.3S">00:28</time> 要用图形界面？打开浏览器，就能进入远程桌面。<br>画面：另一次实录中，学生甲从工作区进入 noVNC。创建后约一分五十四秒打开，含课件准备。</p>
+<h2><time datetime="PT35S">00:35</time> 内核与路由</h2>
+<p><time datetime="PT35.2S">00:35</time> 学生改内核，重新编译，查清子进程为什么没被追踪。<br>画面：学生补上掩码继承。重启后，父子进程各出现一条调用记录。</p>
+<p><time datetime="PT42.1S">00:42</time> 网络课上，报告没变，配好路由才通过。<br>画面：两次提交相隔约一百三十一秒，指定静态路由从零分到满分，不代表端到端连通。</p>
+<h2><time datetime="PT48S">00:48</time> 作业验收</h2>
+<p><time datetime="PT48.2S">00:48</time> 回到那道交接题，两次提交都能查。<br>画面：教师看到两次提交，自动评测分别得六十和八十分，满分八十。</p>
+<p><time datetime="PT53.1S">00:53</time> 老师复核后发布成绩，学生能看到总分和人工评分。<br>画面：教师发布后，学生看到总分一百，其中人工评分二十。</p>
+<h2><time datetime="PT60S">01:00</time> GPU 与 AI</h2>
+<p><time datetime="PT60.2S">01:00</time> 卫星图分类，两组训练，这一次只差四张。<br>画面：系统 SSH 检查显卡。遥感分类同一留出集五千四百张，基线判对四千三百一十二张，旋转组多判对四张。</p>
+<p><time datetime="PT66.1S">01:06</time> 智能助手写的脚本，研究者还要独立复算。<br>画面：另一项目的草稿漏了年份。研究者审改后复算月均值，核对缺测处理。</p>
+<h2><time datetime="PT72S">01:12</time> 分配与用量</h2>
+<p><time datetime="PT72.2S">01:12</time> 实验中心按课表分配名额。<br>画面：周一八点半到十点，预留日历显示一台桌面已批准。</p>
+<p><time datetime="PT76.2S">01:16</time> 教学和科研各用了多少，按课程、按项目分开查。<br>画面：回看另一次演示的历史用量，先查课程，再查项目。不同分组不相加，不是本轮训练用时。</p>
+<h2><time datetime="PT83S">01:23</time> 走出机房</h2>
+<p><time datetime="PT83.6S">01:23</time> 让实验室，走出机房。<br>画面：LabWeaver 品牌、官网地址和两组科研数据的来源。</p>
+</details>
+<!-- film:campus:end -->
+          <div class="media-links">
+            <a href="media/campus.mp4?v=campus28" download>下载 MP4</a>
+            <a href="media/campus.vtt?v=campus28" download>字幕 VTT</a>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="roles" id="roles">
+      <div class="wrap">
+        <nav class="role-index" aria-labelledby="roles-title">
+          <h2 id="roles-title">按角色直达</h2>
+          <a href="#role-leader">高校领导</a>
+          <a href="#role-center">实验中心</a>
+          <a href="#role-it">信息化部门</a>
+          <a href="#role-teacher">教师</a>
+          <a href="#role-student">学生</a>
+          <a href="#role-research">科研团队</a>
+        </nav>
+        <ul class="role-guide">
+          <li id="role-leader">
+            <p class="role">高校领导</p>
+            <h3>教学与科研共用，账能分清吗？</h3>
+            <p>同一学院的测试记录里，管理员分别查到了程序设计课的 CPU 小时和遥感项目的 GPU 小时。</p>
+            <div class="actions"><a href="#scene-center">看用量实录</a><a href="#adv-billing">查计费口径</a><a href="media/campus.pptx?v=campus28" download>下载汇报稿 PPTX</a></div>
+          </li>
+          <li id="role-center">
+            <p class="role">实验中心</p>
+            <h3>名额用完，下一位怎么上机？</h3>
+            <p>在并发上限为 1 的演示课里，前一位学生停机后，后一位原本排队的作业接着启动。</p>
+            <div class="actions"><a href="#scene-center">看排队补位</a><a href="media/campus-center.zip?v=campus28" download>下载课前核对包 ZIP</a></div>
+          </li>
+          <li id="role-it">
+            <p class="role">信息化部门</p>
+            <h3>现有资源能接下多大的班？</h3>
+            <p>历史测试中，100 个环境分批就绪，同时运行峰值为 43 个。校内试点需按实际规格和配额再测。</p>
+            <div class="actions"><a href="#scale">查实测数据</a><a href="#pilot">准备技术交流</a></div>
+          </li>
+          <li id="role-teacher">
+            <p class="role">教师</p>
+            <h3>报告写对了，操作也做对了吗？</h3>
+            <p>网络课上，学生两次交了同一份报告。教师对照两次判定，看到配置静态路由前后的差别。</p>
+            <div class="actions"><a href="#scene-network">看路由核验</a><a href="https://portal.labweaver.2018wzh.top/help/teacher#grade_release">查成绩发布步骤 ↗</a></div>
+          </li>
+          <li id="role-student">
+            <p class="role">学生</p>
+            <h3>用自己的电脑，怎么做实验？</h3>
+            <p>程序设计课里，学生在浏览器桌面上改代码、再提交。操作系统课里，学生用本地 SSH 连到获授权的教学机。</p>
+            <div class="actions"><a href="#scene-classroom">看桌面编程</a><a href="#scene-xv6">跟做内核调试</a></div>
+          </li>
+          <li id="role-research">
+            <p class="role">科研团队</p>
+            <h3>换一种训练方法，错例变了吗？</h3>
+            <p>课题组用同一批卫星图做两次 GPU 训练，只改变旋转增强条件，再逐张比对预测结果。</p>
+            <div class="actions"><a href="#scene-gpu">看训练对照</a><a href="#scene-ai">跟做数据复算</a></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap scenes" id="scenes" aria-labelledby="schedule-title">
+      <header id="timeline" class="page-head">
+        <svg class="weave" aria-hidden="true" viewBox="0 0 1200 30" preserveAspectRatio="none">
+          <path d="M0 7H400C490 7 480 23 570 23H1200"/>
+          <path d="M0 23H400C490 23 480 7 570 7H1200"/>
+        </svg>
+        <p class="kicker">实操课表</p>
+        <h2 id="schedule-title">这一周，学院的机器怎么用？</h2>
+        <p class="section-note" id="schedule-note">示例课表，不是实时排课。六段实操均附文字稿、复现步骤与实验包。<a href="#sources">查看演示条件与数据来源</a></p>
+      </header>
+      <div class="schedule">
+        <nav class="tablist" aria-label="选择实操片" aria-describedby="schedule-note">
+          <a id="tab-center" href="#scene-center">
+            <span class="period">01</span><strong>课前 · 实验中心</strong><span class="runtime"></span>
+            <span class="question">下周有课，机位够吗？</span>
+          </a>
+          <a id="tab-classroom" href="#scene-classroom">
+            <span class="period">02</span><strong>周一 · 程序设计</strong><span class="runtime"></span>
+            <span class="question">两班十点交接，要算两台机器吗？</span>
+          </a>
+          <a id="tab-xv6" href="#scene-xv6">
+            <span class="period">03</span><strong>周二 · 操作系统</strong><span class="runtime"></span>
+            <span class="question">为什么看得到父进程，却追不到子进程？</span>
+          </a>
+          <a id="tab-network" href="#scene-network">
+            <span class="period">04</span><strong>周三 · 计算机网络</strong><span class="runtime"></span>
+            <span class="question">报告写对了，路由就配对了吗？</span>
+          </a>
+          <a id="tab-gpu" href="#scene-gpu">
+            <span class="period">05</span><strong>周四 · GPU 训练</strong><span class="runtime"></span>
+            <span class="question">同一张卫星图，两个模型为什么判断不同？</span>
+          </a>
+          <a id="tab-ai" href="#scene-ai">
+            <span class="period">06</span><strong>周五 · 科研助手</strong><span class="runtime"></span>
+            <span class="question">AI 算出的月均值，能直接写进报告吗？</span>
+          </a>
+        </nav>
+        <div class="scene-panel" id="scene-center">
+          <article>
+            <div class="heading"><span class="period">课前 · 实验中心</span><a href="#timeline">返回课表 ↑</a></div>
+            <h3 tabindex="-1">下周有课，机位够吗？</h3>
+            <figure>
+              <video id="center-video" aria-label="下周有课，机位够吗？" aria-details="center-transcript" controls playsinline loading="lazy" preload="none" width="1920" height="1080" poster="media/campus-center.jpg?v=campus28" src="media/campus-center.mp4?v=campus28">
+                <track kind="captions" src="media/campus-center.vtt?v=campus28" srclang="zh" label="中文字幕" default>
+              </video>
+              <p class="media-status" role="status"></p>
+              <!-- film:campus-center:start -->
+<span class="film-duration">03:40</span>
+<div class="chapters">
+<button type="button" data-video="center-video" data-seek="0"><time datetime="PT0S">00:00</time> 下周有课，机位够吗？</button>
+<button type="button" data-video="center-video" data-seek="25"><time datetime="PT25S">00:25</time> 一份申请，谁来批准？</button>
+<button type="button" data-video="center-video" data-seek="65"><time datetime="PT65S">01:05</time> 课堂并发演示 · 谁在等？</button>
+<button type="button" data-video="center-video" data-seek="125"><time datetime="PT125S">02:05</time> 腾出名额，额度也回收吗？</button>
+<button type="button" data-video="center-video" data-seek="170"><time datetime="PT170S">02:50</time> 用量怎么对？</button>
+</div>
+<ul class="evidence">
+<li>停机补位后，课堂等待数回到零；课程池仍分配了 6 核、12 GiB 内存和 60 GiB 存储。</li>
+<li>遥感分类工作区属于独立项目；项目 GPU 额度为一张，不是课堂并发名额。</li>
+<li>历史用量：程序设计课 CPU 0.374686 小时，遥感分类项目 GPU 0.104985 小时。非晚间训练用量，分组不相加。</li>
+</ul>
+<details class="transcript" id="center-transcript"><summary>完整文字稿</summary>
+<h4><time datetime="PT0S">00:00</time> 下周有课，机位够吗？</h4>
+<p><time datetime="PT0S">00:00</time> 下周有课，机位够吗？<br>画面：平台管理员回看已经批准的周一程序设计课预约，上海时间 08:30 至 10:00，数量 1。</p>
+<p><time datetime="PT8S">00:08</time> 先看哪门课在哪个时段要机器，再看还能分多少。<br>画面：拍摄时组织池 CPU 已分配 21/26，GPU 1/1，VM 2/5。这不是实时利用率。</p>
+<p><time datetime="PT17S">00:17</time> 这里看的是已分配的额度，不是机器此刻有多忙。<br>画面：组织池临时测试额度，不是生产配置示例。</p>
+<h4><time datetime="PT25S">00:25</time> 一份申请，谁来批准？</h4>
+<p><time datetime="PT25S">00:25</time> 老师选好桌面模板，申请一个名额。<br>画面：教师选 Ubuntu 24.04 图形桌面，申请每周一 08:30–10:00 一个名额。</p>
+<p><time datetime="PT39S">00:39</time> 实验中心按课程、时间和数量核对，再批准。<br>画面：平台管理员在全部预留里打开同一条待审批记录。</p>
+<p><time datetime="PT53S">00:53</time> 老师刷新就能查到，不用再填一遍。批准不代表桌面已经启动。<br>画面：教师刷新原申请，核对已批准状态。</p>
+<h4><time datetime="PT65S">01:05</time> 课堂并发演示 · 谁在等？</h4>
+<p><time datetime="PT65S">01:05</time> 为了看清排队过程，这门小班课只开一个并发名额。<br>画面：甲的环境运行中，乙点击一次开始作业。</p>
+<p><time datetime="PT80S">01:20</time> 老师刷新课程，能看到正在运行和排队的人数。<br>画面：教师对照运行环境、并发上限和排队等待，乙查看提示。</p>
+<p><time datetime="PT96S">01:36</time> 甲做完题，先保存，再主动停机。<br>画面：甲保存程序设计作业，停止自己的环境。</p>
+<p><time datetime="PT112S">01:52</time> 再看乙原来的作业，不用重新创建。<br>画面：乙只申请一次，约 20 分 12 秒后就绪。甲点击停机到乙就绪约 62 秒。乙进入独立目录，不包含甲的 main.cpp。</p>
+<h4><time datetime="PT125S">02:05</time> 腾出名额，额度也回收吗？</h4>
+<p><time datetime="PT125S">02:05</time> 腾出上机名额，不等于收回整个项目的额度。<br>画面：教师回到课堂并发：运行环境 1，并发上限 1，排队等待 0。</p>
+<p><time datetime="PT136S">02:16</time> 两份项目预留都还在，课程池里依然分出了六个核心。<br>画面：甲、乙分别预留 3 核、6 GiB 内存、30 GiB 存储；课程池共分配 6 核、12 GiB 内存、60 GiB 存储。</p>
+<p><time datetime="PT146S">02:26</time> 课题组的训练在另一个项目里，要看它自己的配额。<br>画面：另一次拍摄中，研究者核对遥感分类项目的配额和在运行的工作区成员，不是课堂并发名额。</p>
+<h4><time datetime="PT170S">02:50</time> 用量怎么对？</h4>
+<p><time datetime="PT170S">02:50</time> 回看上一次演示的用量，先按课程查，再按项目查。<br>画面：名称为脱敏标注。按课程查 CPU 小时：程序设计 0.374686，计算机网络 0.552182。</p>
+<p><time datetime="PT188S">03:08</time> 分别看处理器和显卡用了多少小时。计算时长不是利用率。<br>画面：回看前次演示的项目用量：遥感分类 GPU 0.104985 小时，环境数据分析 CPU 0.386364 小时。不是新一轮训练用量；分组总数一致，不相加。</p>
+<p><time datetime="PT202S">03:22</time> 本次只核用量，不折算费用。<br>画面：计费未开启。这是修复课程归属查询后，对同一批历史计量记录的只读复核。</p>
+<p><time datetime="PT213S">03:33</time> 先拿下周的一门课，核一遍时段和名额。<br>画面：片尾给出课前核对表入口。</p>
+</details>
+<!-- film:campus-center:end -->
+              <div class="media-links">
+                <a href="media/campus-center.mp4?v=campus28" download>下载 MP4</a>
+                <a href="media/campus-center.vtt?v=campus28" download>字幕 VTT</a>
+              </div>
+            </figure>
+            <div class="try">
+              <h4>照着做</h4>
+              <p>平台管理员核对预留和组织用量，任课教师申请名额。</p>
+              <div class="actions">
+                <a class="btn primary" href="https://portal.labweaver.2018wzh.top/supervisor/reservations">查看课堂预留 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/experiments/courses">教师进入课程 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/admin#reservations">管理员手册 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/teacher#course_capacity">教师手册 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <details class="tutorial">
+              <summary>课前核对表 · 环境、步骤与复现包</summary>
+              <ol>
+                <li>管理员打开 Supervisor → 课堂预留 → 预留日历，按学院核对时段，再看组织池的已分配量和上限。已分配额度不是实时利用率。</li>
+                <li>教师进入程序设计课的「并发与预留」，选同一桌面模板，在下一个可用教学日申请 08:30–10:00（上海时间）、1 个名额。管理员在「全部预留」核准原记录，教师刷新确认，勿重复申请。</li>
+                <li>另做课堂并发演示：用并发上限为 1 的专用小班。甲运行时乙只点一次「开始作业」。教师记录运行数与等待数。甲保存并主动停机后，核对乙原有作业的状态及两份作业归属。</li>
+                <li>对照课程池和科研工作区各自的项目预留。管理员在「资源池 → 组织用量」选相同日期和学院，分别按课程、项目汇总 CPU 小时和 GPU 小时。仅在有入账记录时再查 Credits 流水。</li>
+              </ol>
+              <p>批准预留不保证环境已就绪；释放课堂名额不等于收回项目预留或共享卷。本实验不证明 GPU 会自动转给另一门课。</p>
+              <div class="actions">
+                <a href="media/campus-center.zip?v=campus28" download>下载实验中心复现包 ZIP</a>
+                <a href="https://portal.labweaver.2018wzh.top/downloads">接入工具 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/account/ssh-keys">登记 SSH 公钥 <span aria-hidden="true">↗</span></a>
+              </div>
+            </details>
+            <a class="next" href="#scene-classroom">下一节：周一 · 程序设计 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <div class="scene-panel" id="scene-classroom">
+          <article>
+            <div class="heading"><span class="period">周一 · 程序设计</span><a href="#timeline">返回课表 ↑</a></div>
+            <h3 tabindex="-1">两班十点交接，要算两台机器吗？</h3>
+            <figure>
+              <video id="classroom-video" aria-label="两班十点交接，要算两台机器吗？" aria-details="classroom-transcript" controls playsinline loading="lazy" preload="none" width="1920" height="1080" poster="media/campus-classroom.jpg?v=campus28" src="media/campus-classroom.mp4?v=campus28">
+                <track kind="captions" src="media/campus-classroom.vtt?v=campus28" srclang="zh" label="中文字幕" default>
+              </video>
+              <p class="media-status" role="status"></p>
+              <!-- film:campus-classroom:start -->
+<span class="film-duration">04:00</span>
+<div class="chapters">
+<button type="button" data-video="classroom-video" data-seek="0"><time datetime="PT0S">00:00</time> 两班十点交接，要算两台机器吗？</button>
+<button type="button" data-video="classroom-video" data-seek="35"><time datetime="PT35S">00:35</time> 学生在哪里动手？</button>
+<button type="button" data-video="classroom-video" data-seek="70"><time datetime="PT70S">01:10</time> 同一分钟，谁先算？</button>
+<button type="button" data-video="classroom-video" data-seek="155"><time datetime="PT155S">02:35</time> 哪一版得了分？</button>
+<button type="button" data-video="classroom-video" data-seek="210"><time datetime="PT210S">03:30</time> 成绩册对得上吗？</button>
+</div>
+<ul class="evidence">
+<li>交接样例从 2 修正到 1，普通交叠仍为 2；修正稿通过八组公开自测。</li>
+<li>两次冻结源码独立保留。自动分从 60/80 变为 80/80，教师另给 20 分，发布后甲看到 100/100。</li>
+<li>教师导出的成绩与甲看到的总分一致。甲点停约 62 秒后，乙原有作业就绪。</li>
+</ul>
+<details class="transcript" id="classroom-transcript"><summary>完整文字稿</summary>
+<h4><time datetime="PT0S">00:00</time> 两班十点交接，要算两台机器吗？</h4>
+<p><time datetime="PT0S">00:00</time> 两班十点交接，要算两台机器吗？<br>画面：题面标出八点半到十点、十点到十一点两段时间。</p>
+<p><time datetime="PT13S">00:13</time> 开始那一分钟算占用，结束那一分钟就不算了。<br>画面：半开区间规则和求最大重叠数的输入输出同屏。</p>
+<p><time datetime="PT26S">00:26</time> 把下机时间推迟十分钟，峰值就从一变成了二。这是算法题，不是自动排课。<br>画面：教师在本机并列打开两组公开样例，第一段的结束时间从 600 变为 610。</p>
+<h4><time datetime="PT35S">00:35</time> 学生在哪里动手？</h4>
+<p><time datetime="PT35S">00:35</time> 老师发布 C++17 作业。测试用例留在教师项目里。<br>画面：教师从独立项目发布私有用例，选择 Ubuntu 24.04 图形桌面、参考评分器、C++17 和发布成绩后可见。</p>
+<p><time datetime="PT52S">00:52</time> 学生从课程里开始作业，打开远程桌面。<br>画面：学生甲只创建一次作业，从工作区的桌面入口打开 VNC。约 1 分 54 秒包含课件准备，不是就绪时延；最后进入 XFCE。</p>
+<h4><time datetime="PT70S">01:10</time> 同一分钟，谁先算？</h4>
+<p><time datetime="PT70S">01:10</time> 先编译第一版，把开始和结束排成一列。<br>画面：学生甲在 noVNC 的桌面终端将 first.cpp 另存为 main.cpp，编译后运行普通交叠样例，输出 2。</p>
+<p><time datetime="PT84S">01:24</time> 换成交接样例，为什么多算了一台？<br>画面：十点交接样例也输出 2，正确答案是 1。</p>
+<p><time datetime="PT99S">01:39</time> 第一次提交，老师看到部分正确，自动评测六十分。<br>画面：教师在提交约一分钟后核对冻结文件与 60/80 的判定，只展示中性编号和通过状态。</p>
+<p><time datetime="PT116S">01:56</time> 回到公开样例。第六百分钟，程序先加后减，多算了一台。<br>画面：甲在桌面打开跟踪输出：第 600 分钟 active 先到 2，peak 记下了这个错误峰值。</p>
+<p><time datetime="PT126S">02:06</time> 把同一分钟的变化全部加完，再更新峰值。<br>画面：使用本课另装的图形 Vim 按时间戳分组累加。部分注释和保存步骤已剪去。</p>
+<p><time datetime="PT142S">02:22</time> 重新编译。十点交接只算一台，普通交叠仍然是两台。<br>画面：修正稿复跑两道样例，并通过八组公开自测。这不是教师私有用例的分数。</p>
+<h4><time datetime="PT155S">02:35</time> 哪一版得了分？</h4>
+<p><time datetime="PT155S">02:35</time> 同一个文件再交一次。老师能看到两份源码，自动分从六十变成八十。<br>画面：甲第二次冻结 main.cpp。教师核对两次提交：首稿 882 字节，终稿 1,208 字节，自动评测由 60/80 变为 80/80。随后在本机对读两份下载件，不是内置对比编辑器。</p>
+<p><time datetime="PT171S">02:51</time> 发布之前，学生还看不到分数。<br>画面：学生甲看到评测完成，但无法查看判定或总分。</p>
+<p><time datetime="PT184S">03:04</time> 交接规则和复杂度说明，老师核对后，各给了十分。<br>画面：教师审阅终稿说明，保存人工分 20，确认发布。</p>
+<p><time datetime="PT199S">03:19</time> 学生刷新，看到总分一百分，其中人工评分二十分。<br>画面：发布后学生甲可见总分 100/100，人工项 20 分。</p>
+<h4><time datetime="PT210S">03:30</time> 成绩册对得上吗？</h4>
+<p><time datetime="PT210S">03:30</time> 把成绩册和导出的表格放在一起，核对同一份成绩。<br>画面：教师导出成绩册，核对脱敏 CSV 中自动 80、人工 20、总分 100。学生乙未提交，导出为空，不是零分。</p>
+<p><time datetime="PT220S">03:40</time> 甲保存、停机。大约六十二秒后，乙原先排队的作业就绪。<br>画面：与实验中心片是同一次排队。甲保存 final.cpp 后主动停机，乙进入独立目录，没有甲的 main.cpp。</p>
+<p><time datetime="PT234S">03:54</time> 下载公开样例，试试连续交接。<br>画面：片尾注明程序设计复现包和公开样例入口。</p>
+</details>
+<!-- film:campus-classroom:end -->
+              <div class="media-links">
+                <a href="media/campus-classroom.mp4?v=campus28" download>下载 MP4</a>
+                <a href="media/campus-classroom.vtt?v=campus28" download>字幕 VTT</a>
+              </div>
+            </figure>
+            <div class="try">
+              <h4>照着做</h4>
+              <p>任课教师需有独立评测项目；学生须已入课，并有图形桌面名额。</p>
+              <div class="actions">
+                <a class="btn primary" href="https://portal.labweaver.2018wzh.top/experiments/courses">进入课程 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/experiments/experiments">查看实验 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/student#join_class">学生入课 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/teacher#teacher_cases">私有用例 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/teacher#grade_release">成绩发布 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <details class="tutorial">
+              <summary>C++17 交接题 · 环境、步骤与复现包</summary>
+              <ol>
+                <li>输入首行为区间数 n，其后每行一对分钟 s、e，0 ≤ s &lt; e ≤ 1440。每个区间占一台，求半开区间 <code>[s,e)</code> 的最大重叠数。这是编程题，不是排课功能。</li>
+                <li>教师用 Ubuntu 24.04 图形桌面发布个人实验，选 C++17 参考评分器。四组教师私有用例各 20 分，人工项「边界与复杂度说明」20 分。限时 60 秒，最多 5 次，成绩发布后可见。私有文件放在学生无权访问的独立项目，保留到重评结束。</li>
+                <li>学生开始作业，进入「桌面 → 打开 VNC」。先用 <code>first.cpp</code> 作为 <code>main.cpp</code>，在桌面终端执行 <code>g++ -std=c++17 -Wall main.cpp -o peak</code>。比较普通交叠和首尾交接：<code>printf '2\n510 600\n600 660\n' | ./peak</code> 的正确峰值是 1。</li>
+                <li>提交首稿，再把同一分钟的增减合并后更新峰值，补充边界和复杂度说明，重编译并复测。普通交叠 <code>[510,610)</code> 与 <code>[600,660)</code> 仍应得 2。两次都从同一资源冻结相对路径 <code>main.cpp</code>。</li>
+                <li>教师对照两份冻结源码和评分结果，分别核对交接规则、复杂度说明，各 10 分。发布前检查学生只见待发布；保存人工分并发布后，由学生刷新核对总分，教师对照 CSV 与成绩册。保存文件后停机。</li>
+              </ol>
+              <p>复现包只含公开练习，教师私有用例和答案不公开。图形桌面要求运行中且支持桌面的容器，需额外 1 GiB 内存。</p>
+              <div class="actions">
+                <a href="media/campus-classroom.zip?v=campus28" download>下载程序设计复现包 ZIP</a>
+                <a href="https://portal.labweaver.2018wzh.top/downloads">接入工具 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/account/ssh-keys">登记 SSH 公钥 <span aria-hidden="true">↗</span></a>
+              </div>
+            </details>
+            <a class="next" href="#scene-xv6">下一节：周二 · 操作系统 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <div class="scene-panel" id="scene-xv6">
+          <article>
+            <div class="heading"><span class="period">周二 · 操作系统</span><a href="#timeline">返回课表 ↑</a></div>
+            <h3 tabindex="-1">为什么看得到父进程，却追不到子进程？</h3>
+            <figure>
+              <video id="xv6-video" aria-label="为什么看得到父进程，却追不到子进程？" aria-details="xv6-transcript" controls playsinline loading="lazy" preload="none" width="1920" height="1080" poster="media/campus-xv6.jpg" src="media/campus-xv6.mp4">
+                <track kind="captions" src="media/campus-xv6.vtt" srclang="zh" label="中文字幕" default>
+              </video>
+              <p class="media-status" role="status"></p>
+              <!-- film:campus-xv6:start -->
+<span class="film-duration">04:50</span>
+<div class="chapters">
+<button type="button" data-video="xv6-video" data-seek="0"><time datetime="PT0S">00:00</time> 为什么追不到子进程？</button>
+<button type="button" data-video="xv6-video" data-seek="30"><time datetime="PT30S">00:30</time> 系统 SSH 和编辑器怎么接入？</button>
+<button type="button" data-video="xv6-video" data-seek="65"><time datetime="PT65S">01:05</time> 调用怎么走进内核？</button>
+<button type="button" data-video="xv6-video" data-seek="140"><time datetime="PT140S">02:20</time> kfork 漏了什么？</button>
+<button type="button" data-video="xv6-video" data-seek="210"><time datetime="PT210S">03:30</time> 会不会追踪了所有进程？</button>
+<button type="button" data-video="xv6-video" data-seek="260"><time datetime="PT260S">04:20</time> 教师如何复验？</button>
+</div>
+<ul class="evidence">
+<li>初版只追踪到父进程。学生在 kfork 中补上追踪掩码的继承逻辑，重新编译内核。</li>
+<li>重启后父 3、子 4 各有一条 getpid 记录；关闭追踪后，两条记录都不再出现。</li>
+<li>教师另取干净源码复验四组命令，得到 PASS: 4 checks；非平台内置自动判分。</li>
+</ul>
+<details class="transcript" id="xv6-transcript"><summary>完整文字稿</summary>
+<h4><time datetime="PT0S">00:00</time> 为什么追不到子进程？</h4>
+<p><time datetime="PT0S">00:00</time> 为什么看得到父进程，却追不到子进程？<br>画面：程序打印父进程 4、子进程 5；内核只记录进程 4 的 getpid。</p>
+<p><time datetime="PT13S">00:13</time> 程序打印了两个进程号，内核追踪却只出现一条。<br>画面：对照 getpid 追踪行和程序自身的输出。</p>
+<h4><time datetime="PT30S">00:30</time> 系统 SSH 和编辑器怎么接入？</h4>
+<p><time datetime="PT30S">00:30</time> 先用系统的 SSH 连上教学机，检查编译器和模拟器。<br>画面：本机 Linux 用 OpenSSH 检查 ProxyJump 配置并登录，教学机返回 QEMU 8.2.2 和 riscv64-linux-gnu。公钥授权和工具链已提前准备，原生 SSH 无需 lw。</p>
+<p><time datetime="PT42S">00:42</time> 再让编辑器读同一份连接配置。<br>画面：官方 VS Code 选择远程主机 xv6，左下角出现 SSH: xv6。远端服务提前备好，不是首次安装计时。</p>
+<p><time datetime="PT52S">00:52</time> 打开的是教学机上的源码，编译和运行也留在远端。<br>画面：略去约 6.8 秒打开文件和确认信任的过程。学生查到 SYS_getpid 的调用号 11，再看 pidpair.c。编译另在终端完成。原生 SSH 不通时才用 lw 经 HTTPS 回退。</p>
+<h4><time datetime="PT65S">01:05</time> 调用怎么走进内核？</h4>
+<p><time datetime="PT65S">01:05</time> 先看前半段实现。左边是启动程序，右边是内核的进程结构。<br>画面：学生另开本机终端，用系统 SSH 连接同一台教学机，在 Vim 分屏对读 user/trace.c 和 kernel/proc.h。</p>
+<p><time datetime="PT75S">01:15</time> 每个进程各存一份掩码，决定哪些调用需要记录。<br>画面：写入 trace_mask 字段，检查启动程序对 trace(mask) 返回值的处理。</p>
+<p><time datetime="PT91S">01:31</time> 沿调用号找到处理函数。等调用返回，只记录掩码选中的那一项。<br>画面：查看 sys_trace 和 SYS_trace 分派，在系统调用返回后按位筛选。</p>
+<p><time datetime="PT116S">01:56</time> 编译内核和文件系统，在模拟器里先跑单进程，再跑父子测试。<br>画面：单核 QEMU 里先跟踪一次 exec，再回看片头的父子测试。</p>
+<h4><time datetime="PT140S">02:20</time> kfork 漏了什么？</h4>
+<p><time datetime="PT140S">02:20</time> 回到开头。子进程已经运行，先查创建它的代码。<br>画面：再次复现：父 12、子 13，只有父进程的内核追踪。</p>
+<p><time datetime="PT157S">02:37</time> 父进程的哪些字段，复制给了孩子？<br>画面：沿 kfork 逐行查看复制过程。</p>
+<p><time datetime="PT176S">02:56</time> 把漏掉的掩码补上，其他条件不变。<br>画面：补上 trace_mask 的继承，保存差异。</p>
+<p><time datetime="PT192S">03:12</time> 重新编译，重启，再看同一条命令。<br>画面：保留输入到结果的连续画面。</p>
+<h4><time datetime="PT210S">03:30</time> 会不会追踪了所有进程？</h4>
+<p><time datetime="PT210S">03:30</time> 把两条调用记录的进程号，和程序打印的父子编号逐一对上。<br>画面：重启后进程号重新分配，父 3、子 4 的 getpid 记录都和程序输出相符。</p>
+<p><time datetime="PT221S">03:41</time> 关掉追踪，再启动一个没开追踪的程序。<br>画面：先用零掩码，再跑独立的新进程。</p>
+<p><time datetime="PT238S">03:58</time> 换一种掩码，检查是否只记录选中的调用。<br>画面：掩码改为 2，只记录 pid 9: fork → 10。再改回 2048，父子都有追踪记录。</p>
+<h4><time datetime="PT260S">04:20</time> 教师如何复验？</h4>
+<p><time datetime="PT260S">04:20</time> 老师从另一份干净源码开始，应用补丁，重新构建。<br>画面：教师复验，非平台内置自动判分。</p>
+<p><time datetime="PT272S">04:32</time> 把终端输出和修改过的代码放在一起核对。<br>画面：教师运行独立复验脚本，四组命令均通过：PASS: 4 checks。</p>
+<p><time datetime="PT284S">04:44</time> 按顺序应用两份补丁，自己验证。<br>画面：片尾注明源码许可与复验入口。</p>
+</details>
+<!-- film:campus-xv6:end -->
+              <div class="media-links">
+                <a href="media/campus-xv6.mp4" download>下载 MP4</a>
+                <a href="media/campus-xv6.vtt" download>字幕 VTT</a>
+              </div>
+            </figure>
+            <div class="try">
+              <h4>照着做</h4>
+              <p>需要一台获授权的普通教学 VM、个人 SSH 公钥和 RISC-V 工具链。</p>
+              <div class="actions">
+                <a class="btn primary" href="https://portal.labweaver.2018wzh.top/resources/vms">进入虚拟机 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/downloads">下载本机工具 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <details class="tutorial">
+              <summary>xv6 内核 trace 手册 · 环境、步骤与复现包</summary>
+              <ol>
+                <li>在「个人设置 → SSH 公钥」登记本机公钥并完成网关授权。按<a href="https://portal.labweaver.2018wzh.top/help/student#native_ssh">原生 SSH 指南</a>固定网关主机公钥，保存教学 VM 的 ProxyJump 配置。用核实过的普通用户名连接，单独核对教学机指纹。下文用 <code>xv6</code> 作为本地 Host 别名。</li>
+                <li>在终端运行 <code>ssh xv6</code> 验证连接。打开本机 VS Code，使用 Remote-SSH 选择同一目标，打开远端实验目录。首次使用须准备与本地版本匹配的 VS Code Server；离线课程由教师提前准备。</li>
+                <li>确认已安装 make、gcc、gcc-riscv64-linux-gnu、binutils-riscv64-linux-gnu、perl、bc、patch 和 QEMU（qemu-system-riscv64 ≥ 7.2）。在专用目录解开包中的 xv6 源归档，将补丁放在 <code>xv6/</code> 的上一级。</li>
+                <li>进入源码根，运行 <code>patch -p1 &lt; ../01-trace.patch</code>。从用户态入口跟到系统调用表，再读进程的 <code>trace_mask</code>。执行 <code>make CPUS=1 qemu</code>，在 xv6 中运行 <code>trace 2048 pidpair</code>，对照两个 PID 与 getpid 记录。</li>
+                <li>按 Ctrl+A 再按 X 退出 QEMU。检查 <code>kfork()</code> 在子进程可运行之前复制了哪些字段。执行 <code>patch -p1 &lt; ../02-inherit.patch</code>，重新构建并运行相同命令，逐一匹配父子 PID。</li>
+                <li>继续运行 <code>trace 0 pidpair</code>、<code>pidpair</code> 和 <code>trace 2 pidpair</code>：前两次应无追踪，最后只追踪 fork。教师从干净源码依次应用补丁、重建，核对终端输出和源码差异。</li>
+              </ol>
+              <p>教师复验内核，不是平台内置的用户态自动评分练习。源码和许可随包提供，普通 VM 不保证预装工具链。</p>
+              <div class="actions">
+                <a href="media/campus-xv6.zip" download>下载操作系统复现包 ZIP</a>
+                <a href="https://portal.labweaver.2018wzh.top/downloads">接入工具 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/account/ssh-keys">登记 SSH 公钥 <span aria-hidden="true">↗</span></a>
+              </div>
+            </details>
+            <a class="next" href="#scene-network">下一节：周三 · 计算机网络 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <div class="scene-panel" id="scene-network">
+          <article>
+            <div class="heading"><span class="period">周三 · 计算机网络</span><a href="#timeline">返回课表 ↑</a></div>
+            <h3 tabindex="-1">报告写对了，路由就配对了吗？</h3>
+            <figure>
+              <video id="network-video" aria-label="报告写对了，路由就配对了吗？" aria-details="network-transcript" controls playsinline loading="lazy" preload="none" width="1920" height="1080" poster="media/campus-network.jpg?v=campus28" src="media/campus-network.mp4?v=campus28">
+                <track kind="captions" src="media/campus-network.vtt?v=campus28" srclang="zh" label="中文字幕" default>
+              </video>
+              <p class="media-status" role="status"></p>
+              <!-- film:campus-network:start -->
+<span class="film-duration">03:30</span>
+<div class="chapters">
+<button type="button" data-video="network-video" data-seek="0"><time datetime="PT0S">00:00</time> 报告写对了，路由就配对了吗？</button>
+<button type="button" data-video="network-video" data-seek="45"><time datetime="PT45S">00:45</time> 文字能证明配置吗？</button>
+<button type="button" data-video="network-video" data-seek="95"><time datetime="PT95S">01:35</time> 下一跳指向哪里？</button>
+<button type="button" data-video="network-video" data-seek="155"><time datetime="PT155S">02:35</time> 两份判定差在哪？</button>
+</div>
+<ul class="evidence">
+<li>两次冻结的 report.txt 都是 410 字节，SHA-256 相同；教师用本机脚本核对。</li>
+<li>可信核验显示：配置前 0/100，配置后 100/100。核的是指定路由，不是端到端连通性。</li>
+<li>教师发布后，学生刷新查看总分 100/100。</li>
+</ul>
+<details class="transcript" id="network-transcript"><summary>完整文字稿</summary>
+<h4><time datetime="PT0S">00:00</time> 报告写对了，路由就配对了吗？</h4>
+<p><time datetime="PT0S">00:00</time> 报告写对了，路由就配对了吗？<br>画面：学生甲用本机查看 report.txt 的设计说明，选择下一跳的理由并计算文件摘要。</p>
+<p><time datetime="PT20S">00:20</time> 把报告放在一旁，先看这次实际分到的环境。<br>画面：工作区展示 client、router、server 和 report。</p>
+<p><time datetime="PT31S">00:31</time> 客户端和服务器不在同一段网里，中间是路由器。<br>画面：工作区成员表中可见两段教学网 lan-a、lan-b，路由器分别接入两网。</p>
+<h4><time datetime="PT45S">00:45</time> 文字能证明配置吗？</h4>
+<p><time datetime="PT45S">00:45</time> 这台机器只接受受限命令。用系统的 SSH 查路由，不能接远程编辑器。<br>画面：学生甲用原生 OpenSSH 通过跳板连接受限账号 lw-student，执行 route show。此账号不支持远程编辑器。没有家目录的提示不代表命令失败。</p>
+<p><time datetime="PT62S">01:02</time> 还没有目标路由。先提交设计说明，不声称已经配好。<br>画面：学生甲在 report 容器里保存 410 字节的 report.txt，提交设计说明。</p>
+<p><time datetime="PT78S">01:18</time> 老师看到第一次判定：没配这条路由，测试点没通过。这时再动手。<br>画面：首交后取得有效的未配置判定，约 35 秒后切到教师评测详情，static_route 为 0/100。</p>
+<h4><time datetime="PT95S">01:35</time> 下一跳指向哪里？</h4>
+<p><time datetime="PT95S">01:35</time> 下一跳得在客户端能直接到达的网段里。<br>画面：对照直连网段和路由器 lan-a 地址。</p>
+<p><time datetime="PT112S">01:52</time> 在受限命令里填目标网段，再指定网关。<br>画面：执行 route add 192.168.50.0/24 via 192.168.40.2。</p>
+<p><time datetime="PT129S">02:09</time> 再查一次，逐项核对目的网段、网关和接口。<br>画面：路由表新增 192.168.50.0/24，下一跳 192.168.40.2，接口 lan-a。只检查该静态路由，不测试端到端连通。</p>
+<p><time datetime="PT141S">02:21</time> 用同一份报告重交。核验结束前，环境保持运行。<br>画面：重开同一份报告，全选核对、不改内容再交。两次提交相隔约 131 秒。</p>
+<h4><time datetime="PT155S">02:35</time> 两份判定差在哪？</h4>
+<p><time datetime="PT155S">02:35</time> 老师用本机脚本查两次提交。报告的文件摘要完全一样，核验到的路由却不同。<br>画面：重交约 25 秒后，教师在本机运行脚本，实时查询两次冻结清单和有效评测。不是平台内置比对界面。</p>
+<p><time datetime="PT165S">02:45</time> 能核实没配置，和根本没拿到可信证据，是两回事。<br>画面：两次核验均有效，第一次 0/100，第二次 100/100。</p>
+<p><time datetime="PT176S">02:56</time> 如果证据无效，要转人工复核，不能直接算零分。<br>画面：这里只说明规则，本轮没有无效证据。教师从成绩册发布成绩。</p>
+<p><time datetime="PT191S">03:11</time> 学生刷新，核对总分，再回看第二次通过的测试点。<br>画面：学生甲的总分为 100/100，第二次 static_route 已通过。</p>
+<p><time datetime="PT203S">03:23</time> 拿着同一份报告，再查一次路由表。<br>画面：片尾给出三节点路由专用课件入口。</p>
+</details>
+<!-- film:campus-network:end -->
+              <div class="media-links">
+                <a href="media/campus-network.mp4?v=campus28" download>下载 MP4</a>
+                <a href="media/campus-network.vtt?v=campus28" download>字幕 VTT</a>
+              </div>
+            </figure>
+            <div class="try">
+              <h4>照着做</h4>
+              <p>仅限已开设专用三节点路由实验的课程，需要受限教学账号和可信核验。</p>
+              <div class="actions">
+                <a class="btn primary" href="https://portal.labweaver.2018wzh.top/experiments/experiments">进入网络实验 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/student#submissions">学生提交手册 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <details class="tutorial">
+              <summary>三节点路由实验 · 环境、步骤与复现包</summary>
+              <ol>
+                <li>确认教师已开设「三节点路由 · Ubuntu 24.04」v2。对照 client、router、server 两段离线教学网，另找出用于提交的 report 容器。仅使用本实验获授权的 client。</li>
+                <li>按<a href="https://portal.labweaver.2018wzh.top/help/student#native_ssh">原生 SSH 指南</a>配置目标别名 <code>client</code>，用户为受限的 <code>lw-student</code>。本地执行 <code>ssh client route show</code>。确认目标路由尚未配置，在 report 中只提交描述设计的 <code>report.txt</code>，等教师核对第一次可信结果。</li>
+                <li>下一跳应在直连网段。执行 <code>ssh client route add 192.168.50.0/24 via 192.168.40.2</code>，再查目的网段、网关和接口。</li>
+                <li>从 report 重交完全相同的文件，保持环境运行到核验结束。教师核对两次报告与 <code>static_route</code>，发布后学生查看。</li>
+              </ol>
+              <p>受限账号只能执行指定路由操作。规则区分可信未配置（0 分）、可信已配置（100 分）和证据无效（转人工）。配置核验不是端到端连通测试。</p>
+              <div class="actions">
+                <a href="media/campus-network.zip?v=campus28" download>下载计算机网络复现包 ZIP</a>
+                <a href="https://portal.labweaver.2018wzh.top/downloads">接入工具 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/account/ssh-keys">登记 SSH 公钥 <span aria-hidden="true">↗</span></a>
+              </div>
+            </details>
+            <a class="next" href="#scene-gpu">下一节：周四 · GPU 训练 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <div class="scene-panel" id="scene-gpu">
+          <article>
+            <div class="heading"><span class="period">周四 · GPU 训练</span><a href="#timeline">返回课表 ↑</a></div>
+            <h3 tabindex="-1">同一张卫星图，两个模型为什么判断不同？</h3>
+            <figure>
+              <video id="gpu-video" aria-label="同一张卫星图，两个模型为什么判断不同？" aria-details="gpu-transcript" controls playsinline loading="lazy" preload="none" width="1920" height="1080" poster="media/campus-gpu.jpg?v=campus28" src="media/campus-gpu.mp4?v=campus28">
+                <track kind="captions" src="media/campus-gpu.vtt?v=campus28" srclang="zh" label="中文字幕" default>
+              </video>
+              <p class="media-status" role="status"></p>
+              <!-- film:campus-gpu:start -->
+<span class="film-duration">04:10</span>
+<div class="chapters">
+<button type="button" data-video="gpu-video" data-seek="0"><time datetime="PT0S">00:00</time> 同一张卫星图，两个模型为什么判断不同？</button>
+<button type="button" data-video="gpu-video" data-seek="30"><time datetime="PT30S">00:30</time> 训练真的用上显卡了吗？</button>
+<button type="button" data-video="gpu-video" data-seek="70"><time datetime="PT70S">01:10</time> 两次训练只改什么？</button>
+<button type="button" data-video="gpu-video" data-seek="135"><time datetime="PT135S">02:15</time> 哪些地块容易认错？</button>
+<button type="button" data-video="gpu-video" data-seek="215"><time datetime="PT215S">03:35</time> 断开连接，就停机了吗？</button>
+</div>
+<ul class="evidence">
+<li>同一划分下，21,600 张训练，5,400 张留出；两组各训练 10 轮。</li>
+<li>基线判对 4,312 张（79.85%），旋转组 4,316 张（79.93%）。仅在本次留出集多判对 4 张。</li>
+<li>九项文件校验通过。项目当日累计 0.213025 GPU 小时，含上午记录、晚间演示和重放，不是单次训练用时。</li>
+</ul>
+<details class="transcript" id="gpu-transcript"><summary>完整文字稿</summary>
+<h4><time datetime="PT0S">00:00</time> 同一张卫星图，两个模型为什么判断不同？</h4>
+<p><time datetime="PT0S">00:00</time> 同一张卫星图，两个模型为什么判断不同？<br>画面：放大本轮留出图 AnnualCrop_1216.jpg，核对真实标签 AnnualCrop。</p>
+<p><time datetime="PT13S">00:13</time> 加上旋转训练，分类就会更准吗？<br>画面：基线预测为公路，旋转组预测为草本植被。虽然意见不同，两组都没认对。</p>
+<h4><time datetime="PT30S">00:30</time> 训练真的用上显卡了吗？</h4>
+<p><time datetime="PT30S">00:30</time> 在遥感分类项目里核对显卡配额，确认工作区成员正在运行。<br>画面：核对项目上限、ProxyJump 配置和 PyTorch 模板。约 81 秒后查看容器状态，这段间隔不是启动耗时。</p>
+<p><time datetime="PT53S">00:53</time> 从本机用系统的 SSH 连进工作区，查设备，再跑矩阵计算。<br>画面：在本机 Linux 桌面使用 OpenSSH 检查设备：Tesla P40，计算能力 6.1，128×128 矩阵检查通过。</p>
+<h4><time datetime="PT70S">01:10</time> 两次训练只改什么？</h4>
+<p><time datetime="PT70S">01:10</time> 先按类别打乱，每类留出两成，只用于检验。<br>画面：查看 EuroSAT RGB 原始类别和分层划分代码。</p>
+<p><time datetime="PT81S">01:21</time> 两组共用初始权重、随机种子和每一轮的样本顺序。<br>画面：查看网络、种子 42、样本排列和训练时独立的随机旋转。</p>
+<p><time datetime="PT91S">01:31</time> 把脚本和图片传到工作区，先核对文件。<br>画面：使用 scp -O 上传两份文件，再用 ssh 核对远端摘要。</p>
+<p><time datetime="PT103S">01:43</time> 第二组只在训练时随机旋转图块，留出集不动。<br>画面：P40 上两组各训练十轮，21,600 张训练、5,400 张留出。三次跳切分别略去 12、35、43 秒。</p>
+<p><time datetime="PT125S">02:05</time> 先看损失怎么变，再去查没参与训练的图片。<br>画面：同轮日志与曲线：基线 46.08 秒，旋转组 47.20 秒，不是性能基准。</p>
+<h4><time datetime="PT135S">02:15</time> 哪些地块容易认错？</h4>
+<p><time datetime="PT135S">02:15</time> 把两组留出集准确率放在一起。一个总数，还看不出错在哪里。<br>画面：基线 4312/5400（79.85%），旋转组 4316/5400（79.93%）。</p>
+<p><time datetime="PT145S">02:25</time> 沿混淆矩阵的一行，找这个类别最容易被认成什么。<br>画面：查看两组混淆矩阵的非对角项。</p>
+<p><time datetime="PT162S">02:42</time> 逐张重算，在这批留出的图片里，旋转组多判对了四张。<br>画面：逐行统计 predictions.csv，核对两组第十轮的结果。</p>
+<p><time datetime="PT177S">02:57</time> 按样本路径排序，先看第一处分歧。<br>画面：对照 AnnualCrop_1216.jpg 的真实标签与两种预测。</p>
+<p><time datetime="PT188S">03:08</time> 再检查两组都认错的图块。<br>画面：首个共同错误 AnnualCrop_1023.jpg，两组都判成了草本植被。</p>
+<p><time datetime="PT202S">03:22</time> 一次随机划分，不能说明换个地区也一样准。<br>画面：回看划分范围与本轮结果。</p>
+<h4><time datetime="PT215S">03:35</time> 断开连接，就停机了吗？</h4>
+<p><time datetime="PT215S">03:35</time> 下载权重、结果和图表，和远端校验值逐项核对。<br>画面：通过 scp -O 取回成果与摘要清单，含两组模型的九项校验均通过。</p>
+<p><time datetime="PT227S">03:47</time> 断开连接不是停机。停机后，再查成员状态和项目用量。<br>画面：研究者停止工作区，约 36 秒后控制台更新。保留的项目卷仍在运行。</p>
+<p><time datetime="PT238S">03:58</time> 这是当天的累计用量，不是单次训练用时。<br>画面：管理员查到该项目当日累计 CPU 和 GPU 各 0.213025 小时，含上午记录、晚间演示和重放。</p>
+<p><time datetime="PT244S">04:04</time> 用同一份划分，再做一组对照。<br>画面：片尾注明 EuroSAT 和卫星数据来源。</p>
+</details>
+<!-- film:campus-gpu:end -->
+              <div class="media-links">
+                <a href="media/campus-gpu.mp4?v=campus28" download>下载 MP4</a>
+                <a href="media/campus-gpu.vtt?v=campus28" download>字幕 VTT</a>
+              </div>
+            </figure>
+            <div class="try">
+              <h4>照着做</h4>
+              <p>需要科研项目、获批 GPU 配额及可运行的 P40 工作区。</p>
+              <div class="actions">
+                <a class="btn primary" href="https://portal.labweaver.2018wzh.top/workspaces/templates">选择工作区模板 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/research#research-start">科研入门 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <details class="tutorial">
+              <summary>EuroSAT 旋转对照 · 环境、步骤与复现包</summary>
+              <ol>
+                <li>从下方数据来源下载 EuroSAT_RGB.zip，核对原站校验值并记录 SHA-256。在项目中选择 PyTorch 2.14.1 · CUDA 12.6 · P40 工作区，确认成员运行中。</li>
+                <li>按<a href="https://portal.labweaver.2018wzh.top/help/student#native_ssh">原生 SSH 指南</a>配置目标别名 <code>gpu</code>。本机用 <code>ssh gpu</code> 连接，执行 <code>/usr/local/bin/check-pytorch-p40</code>，核对设备、使用模式和矩阵计算。把脚本和原始压缩包传到独立目录。</li>
+                <li>执行 <code>/opt/venv/bin/python compare.py EuroSAT_RGB.zip --seed 42 --epochs 10 --out run</code>。按类留出 20%，核对 <code>split.csv</code>，两组保持网络、初始化和样本序一致，仅增强组训练时随机旋转。</li>
+                <li>比较损失曲线、留出准确率与混淆矩阵。按样本编号对齐两份预测表，找出首个分歧和共同错例；如无分歧就记录一致。</li>
+                <li>下载权重、指标和图表，对比远端校验值。工作区停机后检查成员状态，按项目查看用量。</li>
+              </ol>
+              <p>单次随机拆分不能代表跨地区泛化。断开 SSH 不会停机，保留卷可能继续计费。包中不分发源图像和模型权重。</p>
+              <div class="actions">
+                <a href="media/campus-gpu.zip?v=campus28" download>下载GPU 训练复现包 ZIP</a>
+                <a href="https://portal.labweaver.2018wzh.top/downloads">接入工具 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/account/ssh-keys">登记 SSH 公钥 <span aria-hidden="true">↗</span></a>
+              </div>
+            </details>
+            <a class="next" href="#scene-ai">下一节：周五 · 科研助手 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <div class="scene-panel" id="scene-ai">
+          <article>
+            <div class="heading"><span class="period">周五 · 科研助手</span><a href="#timeline">返回课表 ↑</a></div>
+            <h3 tabindex="-1">AI 算出的月均值，能直接写进报告吗？</h3>
+            <figure>
+              <video id="ai-video" aria-label="AI 算出的月均值，能直接写进报告吗？" aria-details="ai-transcript" controls playsinline loading="lazy" preload="none" width="1920" height="1080" poster="media/campus-ai.jpg?v=campus28" src="media/campus-ai.mp4?v=campus28">
+                <track kind="captions" src="media/campus-ai.vtt?v=campus28" srclang="zh" label="中文字幕" default>
+              </video>
+              <p class="media-status" role="status"></p>
+              <!-- film:campus-ai:start -->
+<span class="film-duration">04:00</span>
+<div class="chapters">
+<button type="button" data-video="ai-video" data-seek="0"><time datetime="PT0S">00:00</time> AI 算出的月均值，能直接写进报告吗？</button>
+<button type="button" data-video="ai-video" data-seek="30"><time datetime="PT30S">00:30</time> 助手写完，先审什么？</button>
+<button type="button" data-video="ai-video" data-seek="80"><time datetime="PT80S">01:20</time> 换个程序，能对上吗？</button>
+<button type="button" data-video="ai-video" data-seek="140"><time datetime="PT140S">02:20</time> 报告从哪里发布？</button>
+<button type="button" data-video="ai-video" data-seek="205"><time datetime="PT205S">03:25</time> 下载件是原来那份吗？</button>
+</div>
+<ul class="evidence">
+<li>奥体中心站 2013 年 5 月缺 2 小时，742 个有效小时的均值为 84.99 µg/m³。</li>
+<li>首次查询的空分页参数被拒。明确不分页并分步核对后，成功发布 74,444 字节的报告。</li>
+<li>报告下载件与通过 SSH 取回的远端原件逐字节相同。</li>
+</ul>
+<details class="transcript" id="ai-transcript"><summary>完整文字稿</summary>
+<h4><time datetime="PT0S">00:00</time> AI 算出的月均值，能直接写进报告吗？</h4>
+<p><time datetime="PT0S">00:00</time> 智能助手算出的月均值，能直接写进报告吗？<br>画面：北京多站点空气质量的公开历史数据。2013 年 5 月 2 日 21 时，奥体中心站的 PM2.5 记录为 NA。</p>
+<p><time datetime="PT10S">00:10</time> 没有测到，和测到零，是一回事吗？<br>画面：查找同站同月的缺测：共有两个小时没有读数。</p>
+<p><time datetime="PT21S">00:21</time> 排除缺测，用七百四十二个有效小时作分母。补零，就变成了七百四十四。<br>画面：63,061 ÷ 742 = 84.99 µg/m³，错误补零则为 84.76 µg/m³。</p>
+<h4><time datetime="PT30S">00:30</time> 助手写完，先审什么？</h4>
+<p><time datetime="PT30S">00:30</time> 回看先前的草稿。研究者在本机，请通义千问的四十亿参数模型写分析脚本。<br>画面：本机原生 pi 1.5.2，Qwen3-4B-Instruct-2507 Q4_K_M。隔离目录仅用公开数据。</p>
+<p><time datetime="PT53S">00:53</time> 草稿按站点和月份分组，却漏了年份。这样，不同年份的五月就混在一起了。<br>画面：先前的本机录制跳过约 86 秒模型推理。本轮在 VS Code 对照 station 与 month 分组，未执行草稿。</p>
+<p><time datetime="PT66S">01:06</time> 研究者没有运行这份草稿，而是拿已有的定稿逐项对照。<br>画面：对读两份脚本：草稿虽然打印了拒绝重复记录的说明，却没有实际查重；已有定稿检查站点和年月日时，并按有效小时计算均值。</p>
+<h4><time datetime="PT80S">01:20</time> 换个程序，能对上吗？</h4>
+<p><time datetime="PT80S">01:20</time> 研究者通过本机的 SSH，把定稿和公开数据送进工作区。<br>画面：使用系统 scp -O 上传分析程序、复核程序和公开数据，再以 ssh -F lab.conf 在工作区运行分析。</p>
+<p><time datetime="PT96S">01:36</time> 十二个站，每站四十八个月。先核对有效小时和缺测小时，再核对月均值。<br>画面：远端复核 420,768 个站点小时、576 组月均值，PM2.5 缺测 8,739 小时。通过 scp -O 取回 monthly.csv。</p>
+<p><time datetime="PT111S">01:51</time> 再看本机复算。故意把同一条记录放两次，或者把缺测补零，核验都要拦下来。<br>画面：展示本机独立复算和反例测试，重复键和补零均被拒绝，反例不是实际观测。</p>
+<p><time datetime="PT128S">02:08</time> 热图里，颜色表示缺测多少，不是污染程度。<br>画面：本机离线报告中，奥体中心站 2013 年 5 月缺 2 小时，2014 年 12 月缺 357 小时。</p>
+<h4><time datetime="PT140S">02:20</time> 报告从哪里发布？</h4>
+<p><time datetime="PT140S">02:20</time> 换到本机的平台扩展。还是刚才那个模型，屏幕上的另一个名字只是兼容别名。<br>画面：研究者使用 lw pi，实际推理为本机 Qwen3-4B-Instruct-2507 Q4_K_M，qwen4-35b-a3b 只是请求别名。平台扩展没有容器交互终端。</p>
+<p><time datetime="PT152S">02:32</time> 先列资源。工作区里，一个容器和一个卷已经就绪。<br>画面：lw pi 调用 lw_resources，约第 17 秒显示容器和卷均已就绪。</p>
+<p><time datetime="PT161S">02:41</time> 查询先被拒绝。研究者明确参数，再分步核对目标。<br>画面：回看同轮首查：传入空游标，查询被拒。研究者明确不传分页参数，再查询并分步核对目标。</p>
+<p><time datetime="PT173S">02:53</time> 这一步，只选择刚刚核过的容器。<br>画面：lw_select_resource 选择已核过的容器，跳剪省略 7 秒等待。</p>
+<p><time datetime="PT181S">03:01</time> 发布时，重新指定同一个目标，只取这份报告。<br>画面：新进程显式指定同一容器，路径 air/report.html，没有复用上一会话的选择。</p>
+<p><time datetime="PT194S">03:14</time> 看工具回执，核对文件大小和摘要。<br>画面：跳剪省略 6 秒等待，lw_artifact_publish 返回成功。报告共 74,444 字节。</p>
+<h4><time datetime="PT205S">03:25</time> 下载件是原来那份吗？</h4>
+<p><time datetime="PT205S">03:25</time> 下载报告，把文件摘要和远端那份比一比。<br>画面：通过 scp -O 取回原件，另用 lw artifacts download 下载报告。对照两份文件的 SHA-256，再逐字节比较。</p>
+<p><time datetime="PT222S">03:42</time> 打开下载件，回到片头那个缺测小时所在的月份。<br>画面：离线打开下载件，核对 2013 年 5 月奥体中心站的有效小时数、月均值和热图中的两次缺测。</p>
+<p><time datetime="PT233S">03:53</time> 脚本可以请助手起草，分母要自己核。<br>画面：片尾注明 UCI 数据来源和处理方法。</p>
+</details>
+<!-- film:campus-ai:end -->
+              <div class="media-links">
+                <a href="media/campus-ai.mp4?v=campus28" download>下载 MP4</a>
+                <a href="media/campus-ai.vtt?v=campus28" download>字幕 VTT</a>
+              </div>
+            </figure>
+            <div class="try">
+              <h4>照着做</h4>
+              <p>需要获授权的科研工作区、受信模型端点和最小权限的工件发布授权。</p>
+              <div class="actions">
+                <a class="btn primary" href="https://portal.labweaver.2018wzh.top/workspaces">进入工作区 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/help/research#workspace-pi">pi 接入手册 <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <details class="tutorial">
+              <summary>北京空气质量复算 · 环境、步骤与复现包</summary>
+              <ol>
+                <li>从下方来源下载 UCI 501 原始压缩包为 <code>air.zip</code>。在无平台凭证的本机隔离目录请原生 pi 草拟脚本：按站点和月份统计 PM2.5，NA 不计入均值，输出有效与缺测小时、月均值和缺测热图。遇到重复站点小时报错，不联网、不推断因果。</li>
+                <li>人工审阅时间键、单位和分母。按<a href="https://portal.labweaver.2018wzh.top/help/student#native_ssh">原生 SSH 指南</a>配置目标别名 <code>air</code>，用 <code>ssh air</code> 接入数据分析工作区，把公开数据和审核后的脚本放在独立的 <code>air/</code> 目录。</li>
+                <li>在该目录运行 <code>/opt/venv/bin/python analyze.py air.zip</code> 和 <code>python3 verify.py air.zip monthly.csv</code>。独立检查每月有效与缺测小时之和，再比较月均值（µg/m³）；全缺月标为缺测。</li>
+                <li>另用本机 <code>lw pi --config "$CONFIG"</code>，关闭本机内置工具。确认工作区已允许 pi，列资源并选定唯一目标，发布相对路径 <code>air/report.html</code>，核对工件状态。</li>
+                <li>用 <code>lw artifacts download "$ARTIFACT" --output downloaded.html</code> 下载，与远端报告比较 SHA-256。打开下载件，回查有缺测的站点和月份。</li>
+              </ol>
+              <p>本机 pi 扩展不直接读远程文件，也不能代替 SSH 在容器里运行命令。配置与令牌分开保存在仓库外，仅本人可读写，禁止交给模型。</p>
+              <div class="actions">
+                <a href="media/campus-ai.zip?v=campus28" download>下载科研助手复现包 ZIP</a>
+                <a href="https://portal.labweaver.2018wzh.top/downloads">接入工具 <span aria-hidden="true">↗</span></a>
+                <a href="https://portal.labweaver.2018wzh.top/account/ssh-keys">登记 SSH 公钥 <span aria-hidden="true">↗</span></a>
+              </div>
+            </details>
+            <a class="next" href="#start">从你手上的一门课开始 <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet" id="comparison">
+      <div class="wrap">
+        <p class="kicker">建设前后对比</p>
+        <h2>从排机位到验收，哪些步骤变了？</h2>
+        <p class="section-note">以依靠线下机房和人工登记的流程为例。右侧是实操中能核对的记录，不是某所高校的改造成效统计。</p>
+        <table class="comparison">
+          <caption>实验教学与科研流程对照</caption>
+          <thead>
+            <tr><th scope="col">环节</th><th scope="col">建设前</th><th scope="col">建设后</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">课前</th>
+              <td>教师逐一询问空闲机位，实验中心对照多张课表。</td>
+              <td>教师按时段和模板申请名额，管理员在预留日历核对并审批。<a href="#scene-center">核对预留记录 ↑</a></td>
+            </tr>
+            <tr>
+              <th scope="row">上机</th>
+              <td>学生到指定机房，按座位找装好工具的机器。</td>
+              <td>学生进入课程分配的图形桌面，或用 SSH 连接获授权的教学机。<a href="#adv-base">查看接入条件 ↓</a></td>
+            </tr>
+            <tr>
+              <th scope="row">验收</th>
+              <td>只收最终报告，难以还原学生每次修改了什么。</td>
+              <td>教师对照两次提交时保存的源码和评测结果，复核后再发布成绩。<a href="#scene-classroom">对照两次提交 ↑</a></td>
+            </tr>
+            <tr>
+              <th scope="row">科研</th>
+              <td>只留最终图表，复查结果时要重新找脚本和原始数据。</td>
+              <td>研究者保留输入与脚本，独立复算月均值，再下载报告核对文件。<a href="#scene-ai">看复算过程 ↑</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sheet" id="advantages">
+      <div class="wrap">
+        <h2>试之前，先看三个边界</h2>
+        <ol class="checks">
+          <li id="adv-base">
+            <h3>在哪儿写代码？</h3>
+            <p>支持桌面的运行中容器可用 noVNC。也可以登记公钥并授权，用系统 OpenSSH 跳转到自己的机器，无需安装 lw 或 VPN。VS Code 需另装 Remote-SSH，目标须允许开发会话。网络只放行 HTTPS 时可用 lw 备用通道。</p>
+            <a href="https://portal.labweaver.2018wzh.top/help/student#native_ssh">查看 SSH 连接步骤 ↗</a>
+            <a href="#scene-classroom">看程序设计课 ↑</a>
+          </li>
+          <li id="adv-grading">
+            <h3>分数依据是什么？</h3>
+            <p>确定性评分看冻结文件或可信配置，不凭报告猜测。取不到可信证据时交给教师复核。教师决定何时发布，AI 不判分。</p>
+            <a href="#scene-network">看网络课核验 ↑</a>
+          </li>
+          <li id="adv-isolation">
+            <h3>用哪种环境？</h3>
+            <p>普通容器适合日常开发，沙箱任务按作业边界执行。改内核要用获授权的独立教学 VM，并先确认编译工具链与 QEMU。</p>
+            <a href="#scene-xv6">看内核调试 ↑</a>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="scale sheet" id="scale" aria-labelledby="scale-title">
+      <div class="wrap">
+        <header class="page-head">
+          <p class="kicker">规模实测 · 历史测试环境</p>
+          <h2 id="scale-title">一堂百人实验课，资源如何分配？</h2>
+          <p class="section-note">先看一次独立的 Sandbox 容量测试：100 个独立账号各申请一个 1 CPU / 2 GiB 的环境。<strong>100 个环境先后就绪，不等于 100 人同时运行。</strong>这不是百人上课实录。</p>
+        </header>
+
+        <div class="scale-grid">
+          <div class="big-number">
+            <p class="num">43</p>
+            <p class="num-label">个环境同时运行，达到采样峰值</p>
+            <p class="num-note">开测后 62.3 秒，43 个环境已就绪，另有 <mark>57 个因 CPU 不足排队</mark>。这是同一时点的读数，不是全程排队峰值。</p>
+            <p class="num-note">测试先后主动释放 43 个、22 个环境。排队的环境分两批补位，最后一个在开测后约 244 秒就绪。</p>
+            <a href="#scene-center">对照课堂并发演示 ↑</a>
+          </div>
+          <figure class="chart">
+            <p class="chart-hint">横向滚动查看完整时间线 →</p>
+            <div class="chart-scroll" role="region" tabindex="0" aria-label="环境数量时间线，小屏可横向滚动查看">
+            <svg class="load-chart" viewBox="0 0 800 330" role="img" aria-labelledby="load-chart-title load-chart-desc">
+              <title id="load-chart-title">100 个账号的实测时间线：同一时刻最多 43 个环境在运行</title>
+              <desc id="load-chart-desc">横轴为开测后的秒数，纵轴为环境数。62.3 秒时 43 个环境就绪，其余 57 个因 CPU 不足排队；先后释放两批环境后，最后一个排队环境在约 244 秒就绪。</desc>
+              <line class="grid" x1="48" x2="784" y1="290" y2="290"/><text class="tick" x="40" y="294" text-anchor="end">0</text>
+              <line class="grid" x1="48" x2="784" y1="222" y2="222"/><text class="tick" x="40" y="226" text-anchor="end">25</text>
+              <line class="grid" x1="48" x2="784" y1="154" y2="154"/><text class="tick" x="40" y="158" text-anchor="end">50</text>
+              <line class="grid" x1="48" x2="784" y1="86" y2="86"/><text class="tick" x="40" y="90" text-anchor="end">75</text>
+              <line class="grid" x1="48" x2="784" y1="18" y2="18"/><text class="tick" x="40" y="22" text-anchor="end">100</text>
+              <text class="tick" x="48" y="308" text-anchor="middle">0</text>
+              <text class="tick" x="205" y="308" text-anchor="middle">60</text>
+              <text class="tick" x="362" y="308" text-anchor="middle">120</text>
+              <text class="tick" x="519" y="308" text-anchor="middle">180</text>
+              <text class="tick" x="676" y="308" text-anchor="middle">240</text>
+              <text class="axis" x="416" y="326" text-anchor="middle">开测后秒数</text>
+              <path class="area" d="M129.5 290 L144.4 284.6 L159.4 238.3 L174.9 197.5 L190.6 173 L206.1 173 L221.3 173 L236.8 173 L252 173 L267.5 173 L283 173 L299.3 241 L314.7 290 L330 290 L345.4 290 L360.9 290 L376.2 290 L391.4 268.2 L406.6 208.4 L421.6 178.5 L436.6 173 L451.5 173 L466.8 173 L481.7 173 L498.2 173 L513.5 173 L528.9 232.9 L543.9 232.9 L559.1 232.9 L574.4 232.9 L593.4 232.9 L608.1 230.2 L623.3 197.5 L638.3 197.5 L653.3 197.5 L668 194.8 L683 194.8 L698.2 194.8 L713.2 194.8 L728.2 194.8 L743.6 194.8 L758.6 194.8 L758.6 290 L129.5 290 Z"/>
+              <path class="series run" d="M129.5 290 L144.4 284.6 L159.4 238.3 L174.9 197.5 L190.6 173 L206.1 173 L221.3 173 L236.8 173 L252 173 L267.5 173 L283 173 L299.3 241 L314.7 290 L330 290 L345.4 290 L360.9 290 L376.2 290 L391.4 268.2 L406.6 208.4 L421.6 178.5 L436.6 173 L451.5 173 L466.8 173 L481.7 173 L498.2 173 L513.5 173 L528.9 232.9 L543.9 232.9 L559.1 232.9 L574.4 232.9 L593.4 232.9 L608.1 230.2 L623.3 197.5 L638.3 197.5 L653.3 197.5 L668 194.8 L683 194.8 L698.2 194.8 L713.2 194.8 L728.2 194.8 L743.6 194.8 L758.6 194.8"/>
+              <path class="series queue" d="M129.5 265.5 L144.4 194.8 L159.4 159.4 L174.9 121.4 L190.6 135 L206.1 135 L221.3 135 L236.8 135 L252 135 L267.5 135 L283 135 L299.3 135 L314.7 135 L330 135 L345.4 135 L360.9 135 L376.2 135 L391.4 156.7 L406.6 216.6 L421.6 246.5 L436.6 251.9 L451.5 251.9 L466.8 251.9 L481.7 251.9 L498.2 251.9 L513.5 251.9 L528.9 251.9 L543.9 251.9 L559.1 251.9 L574.4 251.9 L593.4 251.9 L608.1 254.6 L623.3 287.3 L638.3 287.3 L653.3 287.3 L668 290 L683 290 L698.2 290 L713.2 290 L728.2 290 L743.6 290 L758.6 290"/>
+              <path class="series del" d="M129.5 290 L144.4 290 L159.4 290 L174.9 290 L190.6 290 L206.1 290 L221.3 290 L236.8 290 L252 290 L267.5 290 L283 290 L299.3 173 L314.7 173 L330 173 L345.4 173 L360.9 173 L376.2 173 L391.4 173 L406.6 173 L421.6 173 L436.6 265.5 L451.5 290 L466.8 290 L481.7 290 L498.2 290 L513.5 290 L528.9 230.2 L543.9 230.2 L559.1 230.2 L574.4 230.2 L593.4 230.2 L608.1 230.2 L623.3 249.2 L638.3 281.8 L653.3 290 L668 290 L683 290 L698.2 290 L713.2 290 L728.2 290 L743.6 290 L758.6 290"/>
+              <line class="peak" x1="48" x2="784" y1="173" y2="173"/>
+              <text class="peak-label" x="780" y="165" text-anchor="end">同时在运行峰值 43</text>
+              <text class="note" x="299" y="30" text-anchor="middle">释放第一批 43 个</text>
+              <text class="note" x="544" y="30" text-anchor="middle">释放第二批 22 个</text>
+              <text class="note" x="728" y="214" text-anchor="middle">最后一个就绪</text>
+            </svg>
+            </div>
+            <ul class="chart-legend">
+              <li><span class="swatch run" aria-hidden="true"></span>正在运行</li>
+              <li><span class="swatch queue" aria-hidden="true"></span>排队等待</li>
+              <li><span class="swatch del" aria-hidden="true"></span>释放中</li>
+              <li><span class="swatch peak" aria-hidden="true"></span>峰值线</li>
+            </ul>
+            <figcaption>当次测试回执的 42 个采样点。「运行」不等于「就绪」：环境与底层容器都准备好才算就绪。释放中的环境可能仍在运行，各列不能直接相加。</figcaption>
+            <details class="raw-data">
+              <summary>查看原始采样表</summary>
+              <div class="table-scroll" tabindex="0" role="region" aria-label="实测采样数据">
+                <table>
+                  <caption>测试环境采样：环境数随时间变化</caption>
+                  <thead><tr><th scope="col">秒</th><th scope="col">正在运行</th><th scope="col">已就绪</th><th scope="col">排队</th><th scope="col">释放中</th></tr></thead>
+                  <tbody>
+                    <tr><th scope="row">32.1</th><td>0</td><td>0</td><td>9</td><td>0</td></tr>
+                    <tr><th scope="row">38.0</th><td>2</td><td>0</td><td>35</td><td>0</td></tr>
+                    <tr><th scope="row">43.9</th><td>19</td><td>3</td><td>48</td><td>0</td></tr>
+                    <tr><th scope="row">50.0</th><td>34</td><td>3</td><td>62</td><td>0</td></tr>
+                    <tr><th scope="row">56.2</th><td>43</td><td>19</td><td>57</td><td>0</td></tr>
+                    <tr><th scope="row">62.3</th><td>43</td><td>43</td><td>57</td><td>0</td></tr>
+                    <tr><th scope="row">68.3</th><td>43</td><td>43</td><td>57</td><td>0</td></tr>
+                    <tr><th scope="row">74.4</th><td>43</td><td>43</td><td>57</td><td>0</td></tr>
+                    <tr><th scope="row">80.4</th><td>43</td><td>43</td><td>57</td><td>0</td></tr>
+                    <tr><th scope="row">86.5</th><td>43</td><td>43</td><td>57</td><td>0</td></tr>
+                    <tr><th scope="row">92.6</th><td>43</td><td>43</td><td>57</td><td>0</td></tr>
+                    <tr><th scope="row">99.0</th><td>18</td><td>0</td><td>57</td><td>43</td></tr>
+                    <tr><th scope="row">105.1</th><td>0</td><td>0</td><td>57</td><td>43</td></tr>
+                    <tr><th scope="row">111.1</th><td>0</td><td>0</td><td>57</td><td>43</td></tr>
+                    <tr><th scope="row">117.2</th><td>0</td><td>0</td><td>57</td><td>43</td></tr>
+                    <tr><th scope="row">123.3</th><td>0</td><td>0</td><td>57</td><td>43</td></tr>
+                    <tr><th scope="row">129.3</th><td>0</td><td>0</td><td>57</td><td>43</td></tr>
+                    <tr><th scope="row">135.3</th><td>8</td><td>1</td><td>49</td><td>43</td></tr>
+                    <tr><th scope="row">141.3</th><td>30</td><td>10</td><td>27</td><td>43</td></tr>
+                    <tr><th scope="row">147.2</th><td>41</td><td>39</td><td>16</td><td>43</td></tr>
+                    <tr><th scope="row">153.1</th><td>43</td><td>43</td><td>14</td><td>9</td></tr>
+                    <tr><th scope="row">159.0</th><td>43</td><td>43</td><td>14</td><td>0</td></tr>
+                    <tr><th scope="row">165.0</th><td>43</td><td>43</td><td>14</td><td>0</td></tr>
+                    <tr><th scope="row">170.9</th><td>43</td><td>43</td><td>14</td><td>0</td></tr>
+                    <tr><th scope="row">177.4</th><td>43</td><td>43</td><td>14</td><td>0</td></tr>
+                    <tr><th scope="row">183.4</th><td>43</td><td>43</td><td>14</td><td>0</td></tr>
+                    <tr><th scope="row">189.5</th><td>21</td><td>21</td><td>14</td><td>22</td></tr>
+                    <tr><th scope="row">195.4</th><td>21</td><td>21</td><td>14</td><td>22</td></tr>
+                    <tr><th scope="row">201.4</th><td>21</td><td>21</td><td>14</td><td>22</td></tr>
+                    <tr><th scope="row">207.4</th><td>21</td><td>21</td><td>14</td><td>22</td></tr>
+                    <tr><th scope="row">214.9</th><td>21</td><td>21</td><td>14</td><td>22</td></tr>
+                    <tr><th scope="row">220.7</th><td>22</td><td>21</td><td>13</td><td>22</td></tr>
+                    <tr><th scope="row">226.7</th><td>34</td><td>24</td><td>1</td><td>15</td></tr>
+                    <tr><th scope="row">232.6</th><td>34</td><td>34</td><td>1</td><td>3</td></tr>
+                    <tr><th scope="row">238.5</th><td>34</td><td>34</td><td>1</td><td>0</td></tr>
+                    <tr><th scope="row">244.3</th><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+                    <tr><th scope="row">250.2</th><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+                    <tr><th scope="row">256.2</th><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+                    <tr><th scope="row">262.1</th><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+                    <tr><th scope="row">268.0</th><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+                    <tr><th scope="row">274.1</th><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+                    <tr><th scope="row">280.0</th><td>35</td><td>35</td><td>0</td><td>0</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+          </figure>
+        </div>
+
+        <dl class="scale-stats">
+          <div><dt>创建失败</dt><dd>0</dd></div>
+          <div><dt>首批开始释放至排队环境运行</dt><dd>中位 48.7 秒，95% 在 134.1 秒内</dd></div>
+          <div><dt>扣费记录</dt><dd>8491 条，无重复结算</dd></div>
+          <div><dt>收尾</dt><dd>100 个环境全部删除，配额恢复</dd></div>
+        </dl>
+        <p class="section-note">这些历史数据仅反映当时的机器、配额和费率，不代表生产容量、并发承诺或本次课堂排队的表现。Sandbox 容量等待、课堂并发等待和 Task 队列是不同机制。</p>
+        <p class="section-note"><strong>本校排课时：</strong>先按同一时段需要上机的人数和每人规格核对容量。若要全班同时操作，不能把分批就绪当作有足够机位；应在上课前用实际模板试跑，再决定扩容或分班。</p>
+        <div id="adv-billing">
+          <h3>用量和费用怎么看？</h3>
+          <p>按学院和日期查组织用量，再按课程或项目分组。CPU 小时、GPU 小时是计算用量，不是设备利用率。启用计费时，另查实际费率和已入账流水；Credits 是内部单位，不等同于人民币。</p>
+          <a href="#scene-center">回到实验中心 ↑</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="sheet wrap" id="sources">
+      <h2>实录和数据从哪里来？</h2>
+      <p>操作系统、网络和两支科研片使用系统 OpenSSH 连接。录制时在 Linux 桌面上通过脚本驱动键鼠，访问真实测试资源。授权与主机密钥核验在镜头外完成。为便于阅读，片中只显示本机别名；独立配置文件 <code>lab.conf</code> 需要加 <code>-F lab.conf</code>，下方课件给出完整命令。</p>
+      <p>实验中心和程序设计保留早期课堂实录。新版 GPU 片的当日项目累计用量包含同日其他运行，不能当作单次训练耗时。科研助手使用原生 SSH 传输文件，平台工件发布与下载仍使用 lw。</p>
+      <div id="adv-evidence">
+        <p>课程与科研演示限同一学院的测试账号，按角色分时操作，不代表全部任务同时运行。复现包提供公开步骤、代码和脱敏材料；不含账号、私有用例、原始录屏或独占资源。内核由教师重新构建验收，历史容量采样单独列示。</p>
+        <h3>遥感分类</h3>
+        <p>Helber 等，EuroSAT RGB v2（MIT），10 类、27,000 张图像。含经处理的 Copernicus Sentinel-2 数据。图像解码为 64 × 64 RGB，按类别分层拆分，仅在训练集对照旋转增强。</p>
+        <div class="actions"><a href="https://zenodo.org/records/7711810">EuroSAT 数据原站 ↗</a><a href="https://github.com/phelber/EuroSAT">作者与许可 ↗</a></div>
+        <h3>北京多站点空气质量</h3>
+        <p>S. Chen，UCI，DOI 10.24432/C5RK5G，CC BY 4.0。2013 年 3 月 1 日至 2017 年 2 月 28 日的 12 站、420,768 条小时记录，不是本校采集。按站点和月份汇总 PM2.5，NA 不计入均值，另统计缺测小时并绘制热图，不作因果推断。</p>
+        <div class="actions"><a href="https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data">UCI 数据原站 ↗</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 许可 ↗</a></div>
+      </div>
+    </section>
+
+    <section id="pilot" class="sheet">
+      <div class="wrap spread">
+        <div>
+          <p class="kicker">高校试用与技术交流</p>
+          <h2>先选一门课，约一次试跑</h2>
+          <p>试用前，和实验中心确认上课人数、时间与验收方式。技术交流时，请信息化部门一起核对账号接入、资源配额和数据边界。</p>
+          <h3>如何联系本校管理员？</h3>
+          <p><strong>还没有账号：</strong>通过学校官网公布的实验中心或信息化部门服务渠道，转交脱敏后的需求单，请对方协助确认试点安排。</p>
+          <p><strong>已有账号：</strong>登录本校控制台，查看页脚的联系方式（如已配置），或打开「反馈与举报」→「意见反馈」，核对内容后自行提交给平台管理员。</p>
+          <a href="https://portal.labweaver.2018wzh.top/">已有账号，直接进入控制台 ↗</a>
+        </div>
+        <div class="local-editor">
+          <label for="pilot-text">校方试点需求单</label>
+          <p id="pilot-hint">直接在下方填写，仅在本页编辑，不会上传或自动保存，也不会创建试用申请。请勿填写个人信息、账号、密钥、内网地址或私有数据。</p>
+          <textarea id="pilot-text" aria-describedby="pilot-hint" rows="9" maxlength="10000" spellcheck="false" autocomplete="off">LabWeaver 高校试点需求单
+目的（课程试用 / 技术交流）：
+课程或科研方向：
+参与人数 / 同时上机人数：
+计划时段与试点周期：
+实验环境与每人资源需求：
+现有设备、账号接入与数据限制：
+希望验证的步骤和验收标准：
+需要管理员协助的问题：</textarea>
+          <div class="editor-actions">
+            <button type="button" class="btn primary" id="pilot-copy">复制需求单</button>
+            <button type="button" class="btn" id="pilot-download">导出为 .txt</button>
+          </div>
+          <noscript>填写后请手动全选并复制到本地文本文件，再转交本校管理员。</noscript>
+          <p id="pilot-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="start" class="sheet">
+      <div class="wrap">
+        <p class="kicker">已有账号</p>
+        <h2>从你手上的一门课开始</h2>
+        <p>需要本校账号与相应权限；视频中的测试课程不会出现在你的账号中。</p>
+        <div class="actions">
+          <a class="btn primary" href="https://portal.labweaver.2018wzh.top/">进入控制台 <span aria-hidden="true">↗</span></a>
+          <a href="https://portal.labweaver.2018wzh.top/help/admin">管理员手册 <span aria-hidden="true">↗</span></a>
+          <a href="https://portal.labweaver.2018wzh.top/help/teacher">教师手册 <span aria-hidden="true">↗</span></a>
+          <a href="https://portal.labweaver.2018wzh.top/help/student">学生手册 <span aria-hidden="true">↗</span></a>
+          <a href="https://portal.labweaver.2018wzh.top/help/research">科研手册 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="sheet wrap">
+    <h2>资料与反馈</h2>
+    <div class="actions">
+      <a href="media/campus.pptx?v=campus28" download>下载学院演示稿 PPTX</a>
+      <a href="https://portal.labweaver.2018wzh.top/help/api">命令行与 API 手册 <span aria-hidden="true">↗</span></a>
+      <a href="#feedback">反馈模板 ↓</a>
+    </div>
+    <details class="archive">
+      <summary>早期演示资料</summary>
+      <p>以下是独立的历史版本。hello 是用户态容器练习，不是内核实验；手写数字和合成数据不是本次科研课题。</p>
+      <ul>
+        <li><strong>早期主片</strong><a href="media/story.mp4" download>视频 MP4</a><a href="media/story.vtt" download>字幕 VTT</a></li>
+        <li><strong>早期编程课</strong><a href="media/classroom.mp4" download>视频 MP4</a><a href="media/classroom.vtt" download>字幕 VTT</a><a href="media/classroom.zip" download>实验包 ZIP</a></li>
+        <li><strong>hello 用户态练习</strong><a href="media/xv6.mp4" download>视频 MP4</a><a href="media/xv6.vtt" download>字幕 VTT</a><a href="media/xv6.zip" download>实验包 ZIP</a></li>
+        <li><strong>早期网络课</strong><a href="media/network.mp4" download>视频 MP4</a><a href="media/network.vtt" download>字幕 VTT</a><a href="media/network.zip" download>实验包 ZIP</a></li>
+        <li><strong>手写数字分类</strong><a href="media/gpu.mp4" download>视频 MP4</a><a href="media/gpu.vtt" download>字幕 VTT</a><a href="media/gpu.zip" download>实验包 ZIP</a></li>
+        <li><strong>合成数据练习</strong><a href="media/ai.mp4" download>视频 MP4</a><a href="media/ai.vtt" download>字幕 VTT</a><a href="media/ai.zip" download>实验包 ZIP</a></li>
+      </ul>
+      <a href="media/LabWeaver.pptx" download>早期演示稿 PPTX</a>
+    </details>
+    <details id="feedback">
+      <summary>反馈模板</summary>
+      <p id="feedback-hint">只在本机编辑，内容不会自动上传。请勿填写姓名、账号、密钥、令牌、内网地址、UUID 或私有数据。请自行交给信任的管理员，也可以登录控制台，使用页底的「反馈与举报」。</p>
+      <div class="local-editor">
+        <label for="feedback-scene">场景</label>
+        <select id="feedback-scene">
+          <option value="center">实验中心</option>
+          <option value="classroom">程序设计</option>
+          <option value="xv6">操作系统</option>
+          <option value="network">计算机网络</option>
+          <option value="gpu">GPU 训练</option>
+          <option value="ai">科研助手</option>
+          <option value="scale">规模实测</option>
+          <option value="site">这个官网</option>
+        </select>
+        <label for="feedback-text">反馈内容</label>
+        <textarea id="feedback-text" aria-describedby="feedback-hint" rows="7" spellcheck="false" autocomplete="off">场景：实验中心
+步骤：跟教程做到哪一步
+实际结果：页面或终端显示了什么（请先脱敏）
+期望：你希望怎样改进
+环境：浏览器与设备，例如手机 Safari 或桌面 Chrome</textarea>
+        <div class="editor-actions">
+          <button type="button" class="btn primary" id="feedback-copy">复制模板</button>
+          <button type="button" class="btn" id="feedback-download">下载为 .txt</button>
+        </div>
+        <p id="feedback-status" role="status"></p>
+      </div>
+    </details>
+    <div class="footer-inner">
+      <p>LabWeaver｜高校实验教学与科研计算平台</p>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
