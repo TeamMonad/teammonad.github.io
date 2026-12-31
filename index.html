@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LabWeaver｜让实验室，走出机房。</title>
-  <meta name="description" content="LabWeaver 高校实验教学与科研计算平台。看六段实操、百人规模测试与建设前后对比，为本校的一门课准备试点需求单。">
+  <meta name="description" content="LabWeaver 高校实验教学与科研计算平台。了解课程发布、远程实验、自动评测、GPU 计算、AI 助手与资源管理，看实操录像，估算一门课需要的资源。">
   <meta name="theme-color" content="#10263B">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LabWeaver｜让实验室，走出机房。">
@@ -13,8 +13,8 @@
   <meta property="og:url" content="https://labweaver.2018wzh.top/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M24 2 44 13.5v21L24 46 4 34.5v-21z' fill='%2310263B'/%3E%3Cpath d='m13 15 11 9 11-9M13 25l11 9 11-9' fill='none' stroke='%2379E2C7' stroke-width='4'/%3E%3C/svg%3E">
   <link rel="preload" as="image" href="media/campus.jpg?v=campus31" fetchpriority="high">
-  <link rel="stylesheet" href="styles.css?v=campus29">
-  <script src="app.js?v=campus28" defer></script>
+  <link rel="stylesheet" href="styles.css?v=portal32">
+  <script src="app.js?v=portal32" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -28,11 +28,12 @@
         LabWeaver
       </a>
       <nav aria-label="主导航">
-        <a href="#roles">角色直达</a>
-        <a href="#scenes">实操课表</a>
-        <a href="#comparison">建设对比</a>
+        <a href="features.html">产品功能</a>
+        <a href="#roles">角色指南</a>
+        <a href="#scenes">实操演示</a>
         <a href="#scale">规模实测</a>
-        <a href="https://portal.labweaver.2018wzh.top/help/">使用手册</a>
+        <a href="#planning">试点规划</a>
+        <a href="#start">使用手册</a>
       </nav>
       <a class="btn login" href="https://portal.labweaver.2018wzh.top/">进入控制台 <span aria-hidden="true">↗</span></a>
     </div>
@@ -43,10 +44,11 @@
         <div class="intro">
           <p class="kicker">高校实验教学与科研计算平台</p>
           <h1 id="hero-title">让实验室，<br><em>走出机房。</em></h1>
-          <p class="lede">学生用自己的 VS Code 连接教学机，也能在浏览器里打开实验桌面。教师在线验收作业，实验中心按课程和科研项目核对用量。</p>
+          <p class="lede">教师把环境和作业一起发给全班。学生用自己的 VS Code 或浏览器桌面做实验。课后，老师能复查每次提交，实验中心能按课程和课题组核对用量。</p>
           <div class="actions">
             <a class="btn primary" href="#film"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 16 16"><path d="M3 1v14l12-7z" fill="currentColor"/></svg>看品牌片</a>
-            <a class="btn" href="#pilot">高校试用与技术交流 <span aria-hidden="true">↓</span></a>
+            <a class="btn" href="features.html">浏览产品功能 <span aria-hidden="true">→</span></a>
+            <a href="#planning">估算一门课的资源需求 ↓</a>
           </div>
         </div>
         <figure id="film">
@@ -99,6 +101,39 @@
           </div>
         </figure>
       </div>
+    </section>
+
+    <section class="wrap sheet" id="features" aria-labelledby="features-title">
+      <p class="kicker">产品功能</p>
+      <h2 id="features-title">一门课，从准备环境到核对成绩</h2>
+      <p class="section-note">选择一项功能，看师生在平台上怎样操作。每段实录都可以直接跳到关键步骤。</p>
+      <div class="feature-grid">
+        <a href="features.html#teaching">
+          <img src="media/feature-classroom.jpg" width="1120" height="630" loading="lazy" alt="">
+          <strong>备课与发布</strong><span>准备统一环境，先用样例试跑评分规则，再发给学生。</span>
+        </a>
+        <a href="features.html#access">
+          <img src="media/feature-xv6.jpg" width="1120" height="630" loading="lazy" alt="">
+          <strong>远程实验</strong><span>从本地 SSH、VS Code 或浏览器桌面进入实验环境。</span>
+        </a>
+        <a href="features.html#assessment">
+          <img src="media/feature-network.jpg" width="1120" height="630" loading="lazy" alt="">
+          <strong>实操评测</strong><span>检查真实网络连通性，按提交版本追溯判定依据。</span>
+        </a>
+        <a href="features.html#compute">
+          <img src="media/feature-gpu.jpg" width="1120" height="630" loading="lazy" alt="">
+          <strong>GPU 与虚拟机</strong><span>比较训练结果，按任务选择容器、整卡直通或 vGPU。</span>
+        </a>
+        <a href="features.html#assistant">
+          <img src="media/feature-ai.jpg" width="1120" height="630" loading="lazy" alt="">
+          <strong>AI 教研助手</strong><span>用 pi 整理实验步骤、起草脚本，再用独立程序复算。</span>
+        </a>
+        <a href="features.html#operations">
+          <img src="media/feature-center.jpg" width="1120" height="630" loading="lazy" alt="">
+          <strong>资源与运维</strong><span>课前查容量，课中看排队，课后分开核算教学与科研。</span>
+        </a>
+      </div>
+      <div class="actions"><a href="#comparison">对照原有机房流程</a><a href="#sources">查看演示数据来源</a></div>
     </section>
 
     <section class="roles" id="roles">
@@ -930,6 +965,34 @@
         <h3>北京多站点空气质量</h3>
         <p>S. Chen，UCI，DOI 10.24432/C5RK5G，CC BY 4.0。2013 年 3 月 1 日至 2017 年 2 月 28 日的 12 站、420,768 条小时记录，不是本校采集。按站点和月份汇总 PM2.5，NA 不计入均值，另统计缺测小时并绘制热图，不作因果推断。</p>
         <div class="actions"><a href="https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data">UCI 数据原站 ↗</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 许可 ↗</a></div>
+      </div>
+    </section>
+
+    <section id="planning" class="sheet wrap" aria-labelledby="planning-title">
+      <p class="kicker">试点规划</p>
+      <h2 id="planning-title">下一节课，要留多少资源？</h2>
+      <p class="section-note">按每人一个独立环境估算。调整同时上机人数，比较分批上课与全班同时上机的差别。</p>
+      <form id="sizing" class="sizing" hidden aria-label="课程资源估算">
+        <div class="sizing-fields">
+          <label>同时上机人数<input name="seats" type="number" min="1" max="10000" required value="40"></label>
+          <label>每人 vCPU 核数<input name="cpu" type="number" min="1" max="256" required value="2"></label>
+          <label>每人内存（GiB）<input name="ram" type="number" min="1" max="4096" required value="4"></label>
+          <label>每人磁盘（GiB）<input name="disk" type="number" min="1" max="65536" required value="20"></label>
+        </div>
+        <div class="sizing-result">
+          <p>同时运行的环境合计</p>
+          <output id="totals" aria-live="polite"></output>
+          <button class="btn" type="submit">添加到试点需求单 ↓</button>
+        </div>
+      </form>
+      <noscript>同时运行的资源需求 = 同时上机人数 × 每人规格。请将计算结果填入下方需求单。</noscript>
+      <p class="section-note">这是资源请求量，不是服务器采购建议。还需单独核算镜像、持久数据、备份、系统开销与故障余量；GPU 要按实际可分配规格另算。</p>
+      <div class="questions">
+        <h3>学校接入前，先确认这几件事</h3>
+        <details><summary>学生需要安装整套实验软件吗？</summary><p>课程环境在校方集群运行。开放图形桌面时，用浏览器即可进入；习惯本地开发的同学可登记 SSH 公钥，用终端或 VS Code 连接。访问实验内网还需要学校开通相应网络权限。</p></details>
+        <details><summary>涉及内核、组网或 GPU 的课怎么试？</summary><p>先用一组真实作业验证启动、连通、提交和回收。涉及特权操作时使用独立虚拟机；使用 vGPU 时还需确认显卡支持、来宾驱动与用户许可。<a href="features.html#compute">查看环境选择方法</a></p></details>
+        <details><summary>校内部署要准备哪些依赖？</summary><p>请信息化部门确认账号与角色、域名和证书、计算节点、网络、存储及备份位置。试点时要演练节点离线后还能否登录、拉取镜像和读回作业，不能只看应用副本数。</p></details>
+        <details><summary>试点结束时，怎样判断能否开课？</summary><p>用计划峰值人数试跑一轮，记录环境就绪时间、排队情况和失败原因；抽查提交版本、评分证据和用量记录，再确认回收后的数据保留范围。<a href="#scale">参考百人分批实测</a></p></details>
       </div>
     </section>
 

@@ -25,7 +25,40 @@ function localEditor(id, filename) {
   return { field, status }
 }
 
-localEditor('pilot', () => 'pilot')
+const pilot = localEditor('pilot', () => 'pilot')
+const sizing = document.getElementById('sizing')
+const totals = document.getElementById('totals')
+function estimate() {
+  if (!sizing.matches(':valid')) {
+    totals.value = '请为每项填写范围内的正整数。'
+    return
+  }
+  const { seats, cpu, ram, disk } = Object.fromEntries(new FormData(sizing))
+  totals.value = `${seats * cpu} vCPU · ${seats * ram} GiB 内存 · ${seats * disk} GiB 磁盘`
+  return `同时 ${seats} 人，每人 ${cpu} vCPU / ${ram} GiB 内存 / ${disk} GiB 磁盘；合计 ${totals.value}。`
+}
+sizing.addEventListener('input', estimate)
+sizing.addEventListener('submit', event => {
+  event.preventDefault()
+  const result = estimate()
+  if (!result) return
+  const line = `资源估算：${result}`
+  const text = pilot.field.value
+  if (!text.split('\\n').includes(line)) {
+    const next = text + (text.endsWith('\\n') ? '' : '\\n') + line
+    if (next.length > pilot.field.maxLength) {
+      totals.value = '需求单已满，请先精简内容。'
+      return
+    }
+    pilot.field.value = next
+  }
+  location.hash = 'pilot'
+  pilot.field.focus()
+  pilot.field.scrollTop = pilot.field.scrollHeight
+  pilot.status.textContent = '估算已加入需求单，原有内容已保留。'
+})
+sizing.hidden = false
+estimate()
 const sceneField = document.getElementById('feedback-scene')
 const feedback = localEditor('feedback', () => `feedback-${sceneField.value}`)
 let edited = feedback.field.value !== feedback.field.defaultValue

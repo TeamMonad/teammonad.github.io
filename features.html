@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>产品功能与操作演示｜LabWeaver</title>
+  <meta name="description" content="从发放实验环境到核对 GPU 用量，观看六段高校教学和科研实操。了解 SSH、图形桌面、网络评测、虚拟机、AI 助手和计量的使用条件。">
+  <meta name="theme-color" content="#10263b">
+  <link rel="stylesheet" href="styles.css?v=portal32">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header" id="top">
+    <div class="wrap mast">
+      <a class="brand" href="index.html" aria-label="LabWeaver 首页">
+        <svg class="brand-mark" width="36" height="40" viewBox="0 0 48 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M24 2 44 13.5v21L24 46 4 34.5v-21z" stroke-width="3"/><path d="m13 15 11 9 11-9M13 25l11 9 11-9" stroke-width="4"/></svg>LabWeaver
+      </a>
+      <nav aria-label="主导航">
+        <a href="features.html" aria-current="page">产品功能</a>
+        <a href="index.html#roles">角色指南</a>
+        <a href="index.html#scenes">实操演示</a>
+        <a href="index.html#scale">规模实测</a>
+        <a href="index.html#planning">试点规划</a>
+        <a href="index.html#start">使用手册</a>
+      </nav>
+      <a class="btn login" href="https://portal.labweaver.2018wzh.top/">进入控制台 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="hero tour-intro">
+      <div class="wrap">
+        <p class="kicker">LabWeaver · 产品导览</p>
+        <h1>从一份实验作业，<em>看到一间实验室。</em></h1>
+        <p>选一个教学或科研问题，播放对应的实录片段。完整演示另附文字稿、实验包和复现步骤。</p>
+        <nav aria-label="功能目录">
+          <a href="#teaching">01 备课发布</a><a href="#access">02 远程实验</a><a href="#assessment">03 实操评测</a>
+          <a href="#compute">04 GPU 计算</a><a href="#assistant">05 AI 助手</a><a href="#operations">06 资源管理</a>
+        </nav>
+      </div>
+    </div>
+    <div class="wrap tour">
+      <section id="teaching" class="sheet spread" aria-labelledby="teaching-title">
+        <div>
+          <p class="kicker">01 / 课程与作业</p>
+          <h2 id="teaching-title">开课前，先替学生跑一遍</h2>
+          <p>把镜像、启动规格和实验说明放进课程模板。学生从同一版本开始，助教排查问题时也有可复现的起点。</p>
+          <ol><li>选定实验环境和班级，设置开放时间。</li><li>用样例检查判分规则，区分自动评分与人工复核。</li><li>教师确认后发布，学生从课程领取自己的环境。</li></ol>
+          <div class="actions"><a href="index.html#scene-classroom">看完整编程课与文字稿</a><a href="https://portal.labweaver.2018wzh.top/help/teacher">教师手册 ↗</a></div>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/feature-classroom.jpg" src="media/campus-classroom.mp4?v=campus31#t=0,40" aria-label="编程课评分规则试跑"><track kind="captions" srclang="zh" label="中文字幕" default src="media/campus-classroom.vtt?v=campus31"></video>
+          <figcaption>程序设计 · 00:00–00:40 · 先定规则，再试跑样例</figcaption>
+        </figure>
+      </section>
+      <section id="access" class="sheet spread" aria-labelledby="access-title">
+        <div>
+          <p class="kicker">02 / 实验接入</p>
+          <h2 id="access-title">保留自己的编辑器，换到学校的环境</h2>
+          <p>以 xv6 为例，学生在本地编辑器里追踪系统调用，编译和调试在远端完成。需要看图形界面时，可切换到浏览器桌面。</p>
+          <dl><dt>SSH / VS Code</dt><dd>登记公钥，复制平台给出的主机和端口，用系统 SSH 或 Remote SSH 连接。</dd><dt>noVNC / 内网接入</dt><dd>图形实验直接打开桌面。需要访问多台实验机时，按校方设置加入实验网络，只能访问已授权的目标。</dd></dl>
+          <div class="actions"><a href="index.html#scene-xv6">跟做 xv6 调试与入网</a><a href="https://portal.labweaver.2018wzh.top/help/student">学生手册 ↗</a></div>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/feature-xv6.jpg" src="media/campus-xv6.mp4?v=campus31#t=30,65" aria-label="本地 SSH 与编辑器接入教学机"><track kind="captions" srclang="zh" label="中文字幕" default src="media/campus-xv6.vtt?v=campus31"></video>
+          <figcaption>操作系统 · 00:30–01:05 · 连接远程教学机</figcaption>
+        </figure>
+      </section>
+      <section id="assessment" class="sheet spread" aria-labelledby="assessment-title">
+        <div>
+          <p class="kicker">03 / 评测与复核</p>
+          <h2 id="assessment-title">同一份报告，为什么两次得分不同？</h2>
+          <p>网络课要求学生配置静态路由。只交一份写对了的报告，不能证明数据包真的到达目标。</p>
+          <ol><li>学生提交时，评测程序检查实验网络的实际连通性。</li><li>学生修正路由后重交，保留两次提交对应的判定。</li><li>教师对照测试结果和报告复核，再发布成绩。</li></ol>
+          <div class="actions"><a href="index.html#scene-network">对比两次判定</a><a href="media/campus-network.zip?v=campus31" download>下载网络实验包</a></div>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/feature-network.jpg" src="media/campus-network.mp4?v=campus31#t=45,95" aria-label="网络实验提交和配置核验"><track kind="captions" srclang="zh" label="中文字幕" default src="media/campus-network.vtt?v=campus31"></video>
+          <figcaption>计算机网络 · 00:45–01:35 · 看报告与实测的差别</figcaption>
+        </figure>
+      </section>
+      <section id="compute" class="sheet spread" aria-labelledby="compute-title">
+        <div>
+          <p class="kicker">04 / 科研计算</p>
+          <h2 id="compute-title">把两次训练放到一起比较</h2>
+          <p>固定数据和训练条件，只改一个变量。保留任务参数、日志与输出，回到具体样本上分析误差。</p>
+          <dl><dt>批处理与容器</dt><dd>交互探索用工作区，耗时训练交给独立任务。关闭本地窗口不等于停止任务。</dd><dt>虚拟机与 vGPU</dt><dd>需要完整操作系统时选 VM。按校内目录申请整卡或虚拟显卡。vGPU 需匹配的驱动，用户自行配置厂商许可。</dd></dl>
+          <div class="actions"><a href="index.html#scene-gpu">复现遥感分类实验</a><a href="https://portal.labweaver.2018wzh.top/help/research">科研手册 ↗</a></div>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/feature-gpu.jpg" src="media/campus-gpu.mp4?v=campus31#t=135,215" aria-label="两次遥感分类实验的混淆矩阵对照"><track kind="captions" srclang="zh" label="中文字幕" default src="media/campus-gpu.vtt?v=campus31"></video>
+          <figcaption>GPU 训练 · 02:15–03:35 · 对比两组预测结果，非 vGPU 性能测试</figcaption>
+        </figure>
+      </section>
+      <section id="assistant" class="sheet spread" aria-labelledby="assistant-title">
+        <div>
+          <p class="kicker">05 / AI 教研助手</p>
+          <h2 id="assistant-title">让 pi 写初稿，让实验回答问题</h2>
+          <p>通过 MCP 工具和课程技能，助手在获准的项目范围内读取材料，协助备课、整理反馈或编写分析脚本。</p>
+          <dl><dt>教师与助教</dt><dd>检查评分草案是否覆盖边界用例，逐项核对学生提交的证据。确定性成绩不由大模型写入。</dd><dt>科研团队</dt><dd>以空气质量数据为例，先审查缺失值处理和统计口径，再运行另一份程序复算月均值。</dd></dl>
+          <div class="actions"><a href="index.html#scene-ai">看独立复算与报告发布</a><a href="media/campus-ai.zip?v=campus31" download>下载复算材料</a></div>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/feature-ai.jpg" src="media/campus-ai.mp4?v=campus31#t=108,158" aria-label="审查 AI 助手生成的数据分析脚本"><track kind="captions" srclang="zh" label="中文字幕" default src="media/campus-ai.vtt?v=campus31"></video>
+          <figcaption>科研复算 · 01:48–02:38 · 核对助手修改的代码</figcaption>
+        </figure>
+      </section>
+      <section id="operations" class="sheet spread" aria-labelledby="operations-title">
+        <div>
+          <p class="kicker">06 / 实验中心</p>
+          <h2 id="operations-title">从课前排队，一直查到课后用量</h2>
+          <p>同一批设备服务多门课和多个研究项目。先看每个时段的申请量，再看实际启动、等待和回收的记录。</p>
+          <ol><li>按课程核对同时上机人数、环境规格和项目配额。</li><li>查看排队和启动失败，定位需要调整的时段或资源。</li><li>按课程与科研项目核对 CPU、GPU 和存储用量，单独排查计量未知区间。</li></ol>
+          <div class="actions"><a href="index.html#scene-center">看审批、排队与用量</a><a href="index.html#scale">查看规模测试方法</a></div>
+        </div>
+        <figure>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/feature-center.jpg" src="media/campus-center.mp4?v=campus31#t=170" aria-label="实验中心按项目核对资源用量"><track kind="captions" srclang="zh" label="中文字幕" default src="media/campus-center.vtt?v=campus31"></video>
+          <figcaption>资源管理 · 02:50 起 · 按课程和项目查用量</figcaption>
+        </figure>
+      </section>
+    </div>
+  </main>
+  <footer id="start" class="sheet"><div class="wrap">
+    <h2>拿一门真实课程试一试</h2>
+    <p>演示使用测试课程和脱敏材料。实际可用的镜像、设备与网络权限由学校配置。</p>
+    <div class="actions"><a class="btn primary" href="index.html#planning">估算课程资源</a><a href="index.html#pilot">填写试点需求单</a><a href="index.html#sources">演示资料来源</a><a href="#top">回到功能目录 ↑</a></div>
+  </div></footer>
+</body>
+</html>
